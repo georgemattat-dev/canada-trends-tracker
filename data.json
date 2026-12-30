@@ -1,7 +1,2311 @@
 {
-  "last_updated": "2026-12-30 12:23:02 PM UTC",
-  "timestamp": 1798633383.839627,
+  "last_updated": "2026-12-30 07:57:40 PM UTC",
+  "timestamp": 1798660661.907357,
   "twitter": [
+    {
+      "time": "Wed Dec 30 2026 19:12:09 GMT+0000 (Coordinated Universal Time)",
+      "epoch": 1798657929.771,
+      "trends": [
+        {
+          "name": "Cuba",
+          "url": "https://twitter.com/search?q=Cuba",
+          "tweet_count": "2.9M"
+        },
+        {
+          "name": "Trump",
+          "url": "https://twitter.com/search?q=Trump",
+          "tweet_count": "1.8M"
+        },
+        {
+          "name": "#BTOsNewNIS",
+          "url": "https://twitter.com/search?q=%23BTOsNewNIS",
+          "tweet_count": ""
+        },
+        {
+          "name": "America",
+          "url": "https://twitter.com/search?q=America",
+          "tweet_count": "607K"
+        },
+        {
+          "name": "Draymond",
+          "url": "https://twitter.com/search?q=Draymond",
+          "tweet_count": "176K"
+        },
+        {
+          "name": "Happy New Year",
+          "url": "https://twitter.com/search?q=Happy%20New%20Year",
+          "tweet_count": "156K"
+        },
+        {
+          "name": "Castro",
+          "url": "https://twitter.com/search?q=Castro",
+          "tweet_count": "268K"
+        },
+        {
+          "name": "#Dazeimages",
+          "url": "https://twitter.com/search?q=%23Dazeimages",
+          "tweet_count": ""
+        },
+        {
+          "name": "Russia",
+          "url": "https://twitter.com/search?q=Russia",
+          "tweet_count": "194K"
+        },
+        {
+          "name": "Schumer",
+          "url": "https://twitter.com/search?q=Schumer",
+          "tweet_count": "126K"
+        },
+        {
+          "name": "The US",
+          "url": "https://twitter.com/search?q=The%20US",
+          "tweet_count": "281K"
+        },
+        {
+          "name": "Communist",
+          "url": "https://twitter.com/search?q=Communist",
+          "tweet_count": "238K"
+        },
+        {
+          "name": "Bardish Chagger",
+          "url": "https://twitter.com/search?q=Bardish%20Chagger",
+          "tweet_count": ""
+        },
+        {
+          "name": "Havana",
+          "url": "https://twitter.com/search?q=Havana",
+          "tweet_count": "112K"
+        },
+        {
+          "name": "Epstein",
+          "url": "https://twitter.com/search?q=Epstein",
+          "tweet_count": "301K"
+        },
+        {
+          "name": "Fetterman",
+          "url": "https://twitter.com/search?q=Fetterman",
+          "tweet_count": "79K"
+        },
+        {
+          "name": "Iran",
+          "url": "https://twitter.com/search?q=Iran",
+          "tweet_count": "317K"
+        },
+        {
+          "name": "Venezuela",
+          "url": "https://twitter.com/search?q=Venezuela",
+          "tweet_count": "214K"
+        },
+        {
+          "name": "Because Canada",
+          "url": "https://twitter.com/search?q=Because%20Canada",
+          "tweet_count": ""
+        },
+        {
+          "name": "Doug Ford",
+          "url": "https://twitter.com/search?q=Doug%20Ford",
+          "tweet_count": ""
+        },
+        {
+          "name": "MAID",
+          "url": "https://twitter.com/search?q=MAID",
+          "tweet_count": "32K"
+        },
+        {
+          "name": "Gallant",
+          "url": "https://twitter.com/search?q=Gallant",
+          "tweet_count": ""
+        },
+        {
+          "name": "Josh Brown",
+          "url": "https://twitter.com/search?q=Josh%20Brown",
+          "tweet_count": ""
+        },
+        {
+          "name": "Engstrom",
+          "url": "https://twitter.com/search?q=Engstrom",
+          "tweet_count": ""
+        },
+        {
+          "name": "Florida",
+          "url": "https://twitter.com/search?q=Florida",
+          "tweet_count": "149K"
+        },
+        {
+          "name": "Connor",
+          "url": "https://twitter.com/search?q=Connor",
+          "tweet_count": "55K"
+        },
+        {
+          "name": "Alaska",
+          "url": "https://twitter.com/search?q=Alaska",
+          "tweet_count": "23K"
+        },
+        {
+          "name": "Easton Cowan",
+          "url": "https://twitter.com/search?q=Easton%20Cowan",
+          "tweet_count": ""
+        },
+        {
+          "name": "Taiwan",
+          "url": "https://twitter.com/search?q=Taiwan",
+          "tweet_count": "59K"
+        },
+        {
+          "name": "Neeraj Datta",
+          "url": "https://twitter.com/search?q=Neeraj%20Datta",
+          "tweet_count": ""
+        },
+        {
+          "name": "Bobby Orr",
+          "url": "https://twitter.com/search?q=Bobby%20Orr",
+          "tweet_count": ""
+        },
+        {
+          "name": "UNICEF",
+          "url": "https://twitter.com/search?q=UNICEF",
+          "tweet_count": "45K"
+        },
+        {
+          "name": "baekhyun",
+          "url": "https://twitter.com/search?q=baekhyun",
+          "tweet_count": "205K"
+        },
+        {
+          "name": "North Korea",
+          "url": "https://twitter.com/search?q=North%20Korea",
+          "tweet_count": "22K"
+        },
+        {
+          "name": "Batista",
+          "url": "https://twitter.com/search?q=Batista",
+          "tweet_count": "29K"
+        },
+        {
+          "name": "Ryan Gosling",
+          "url": "https://twitter.com/search?q=Ryan%20Gosling",
+          "tweet_count": "14K"
+        },
+        {
+          "name": "Dobes",
+          "url": "https://twitter.com/search?q=Dobes",
+          "tweet_count": ""
+        },
+        {
+          "name": "Berube",
+          "url": "https://twitter.com/search?q=Berube",
+          "tweet_count": ""
+        },
+        {
+          "name": "Huska",
+          "url": "https://twitter.com/search?q=Huska",
+          "tweet_count": ""
+        },
+        {
+          "name": "Seyi Vibez",
+          "url": "https://twitter.com/search?q=Seyi%20Vibez",
+          "tweet_count": "118K"
+        },
+        {
+          "name": "House of Commons",
+          "url": "https://twitter.com/search?q=House%20of%20Commons",
+          "tweet_count": ""
+        },
+        {
+          "name": "Miami",
+          "url": "https://twitter.com/search?q=Miami",
+          "tweet_count": "175K"
+        },
+        {
+          "name": "Anthony Davis",
+          "url": "https://twitter.com/search?q=Anthony%20Davis",
+          "tweet_count": "59K"
+        },
+        {
+          "name": "Brazil",
+          "url": "https://twitter.com/search?q=Brazil",
+          "tweet_count": "65K"
+        },
+        {
+          "name": "#Leafs",
+          "url": "https://twitter.com/search?q=%23Leafs",
+          "tweet_count": ""
+        },
+        {
+          "name": "#BalamiAirBusForBAT",
+          "url": "https://twitter.com/search?q=%23BalamiAirBusForBAT",
+          "tweet_count": ""
+        },
+        {
+          "name": "Democrats",
+          "url": "https://twitter.com/search?q=Democrats",
+          "tweet_count": "230K"
+        },
+        {
+          "name": "Good Wednesday",
+          "url": "https://twitter.com/search?q=Good%20Wednesday",
+          "tweet_count": ""
+        },
+        {
+          "name": "Norway",
+          "url": "https://twitter.com/search?q=Norway",
+          "tweet_count": "20K"
+        },
+        {
+          "name": "Cole Reschny",
+          "url": "https://twitter.com/search?q=Cole%20Reschny",
+          "tweet_count": ""
+        }
+      ]
+    },
+    {
+      "time": "Wed Dec 30 2026 18:20:26 GMT+0000 (Coordinated Universal Time)",
+      "epoch": 1798654826.529,
+      "trends": [
+        {
+          "name": "Cuba",
+          "url": "https://twitter.com/search?q=Cuba",
+          "tweet_count": "3M"
+        },
+        {
+          "name": "Trump",
+          "url": "https://twitter.com/search?q=Trump",
+          "tweet_count": "1.9M"
+        },
+        {
+          "name": "Draymond",
+          "url": "https://twitter.com/search?q=Draymond",
+          "tweet_count": "207K"
+        },
+        {
+          "name": "#BTOsNewNIS",
+          "url": "https://twitter.com/search?q=%23BTOsNewNIS",
+          "tweet_count": ""
+        },
+        {
+          "name": "America",
+          "url": "https://twitter.com/search?q=America",
+          "tweet_count": "610K"
+        },
+        {
+          "name": "Castro",
+          "url": "https://twitter.com/search?q=Castro",
+          "tweet_count": "273K"
+        },
+        {
+          "name": "Happy New Year",
+          "url": "https://twitter.com/search?q=Happy%20New%20Year",
+          "tweet_count": "150K"
+        },
+        {
+          "name": "Russia",
+          "url": "https://twitter.com/search?q=Russia",
+          "tweet_count": "195K"
+        },
+        {
+          "name": "Schumer",
+          "url": "https://twitter.com/search?q=Schumer",
+          "tweet_count": "122K"
+        },
+        {
+          "name": "The US",
+          "url": "https://twitter.com/search?q=The%20US",
+          "tweet_count": "286K"
+        },
+        {
+          "name": "Communism",
+          "url": "https://twitter.com/search?q=Communism",
+          "tweet_count": "116K"
+        },
+        {
+          "name": "Havana",
+          "url": "https://twitter.com/search?q=Havana",
+          "tweet_count": "117K"
+        },
+        {
+          "name": "#Dazeimages",
+          "url": "https://twitter.com/search?q=%23Dazeimages",
+          "tweet_count": ""
+        },
+        {
+          "name": "Because Canada",
+          "url": "https://twitter.com/search?q=Because%20Canada",
+          "tweet_count": ""
+        },
+        {
+          "name": "Fetterman",
+          "url": "https://twitter.com/search?q=Fetterman",
+          "tweet_count": "77K"
+        },
+        {
+          "name": "Venezuela",
+          "url": "https://twitter.com/search?q=Venezuela",
+          "tweet_count": "218K"
+        },
+        {
+          "name": "Epstein",
+          "url": "https://twitter.com/search?q=Epstein",
+          "tweet_count": "306K"
+        },
+        {
+          "name": "Liberal MP",
+          "url": "https://twitter.com/search?q=Liberal%20MP",
+          "tweet_count": ""
+        },
+        {
+          "name": "Gallant",
+          "url": "https://twitter.com/search?q=Gallant",
+          "tweet_count": ""
+        },
+        {
+          "name": "MAID",
+          "url": "https://twitter.com/search?q=MAID",
+          "tweet_count": "32K"
+        },
+        {
+          "name": "Engstrom",
+          "url": "https://twitter.com/search?q=Engstrom",
+          "tweet_count": ""
+        },
+        {
+          "name": "Josh Brown",
+          "url": "https://twitter.com/search?q=Josh%20Brown",
+          "tweet_count": ""
+        },
+        {
+          "name": "Florida",
+          "url": "https://twitter.com/search?q=Florida",
+          "tweet_count": "151K"
+        },
+        {
+          "name": "Alaska",
+          "url": "https://twitter.com/search?q=Alaska",
+          "tweet_count": "23K"
+        },
+        {
+          "name": "Doug Ford",
+          "url": "https://twitter.com/search?q=Doug%20Ford",
+          "tweet_count": ""
+        },
+        {
+          "name": "baekhyun",
+          "url": "https://twitter.com/search?q=baekhyun",
+          "tweet_count": "202K"
+        },
+        {
+          "name": "Easton Cowan",
+          "url": "https://twitter.com/search?q=Easton%20Cowan",
+          "tweet_count": ""
+        },
+        {
+          "name": "Taiwan",
+          "url": "https://twitter.com/search?q=Taiwan",
+          "tweet_count": "58K"
+        },
+        {
+          "name": "UNICEF",
+          "url": "https://twitter.com/search?q=UNICEF",
+          "tweet_count": "43K"
+        },
+        {
+          "name": "Neeraj Datta",
+          "url": "https://twitter.com/search?q=Neeraj%20Datta",
+          "tweet_count": ""
+        },
+        {
+          "name": "North Korea",
+          "url": "https://twitter.com/search?q=North%20Korea",
+          "tweet_count": "22K"
+        },
+        {
+          "name": "Batista",
+          "url": "https://twitter.com/search?q=Batista",
+          "tweet_count": "30K"
+        },
+        {
+          "name": "Miami",
+          "url": "https://twitter.com/search?q=Miami",
+          "tweet_count": "178K"
+        },
+        {
+          "name": "Pope",
+          "url": "https://twitter.com/search?q=Pope",
+          "tweet_count": "46K"
+        },
+        {
+          "name": "Dobes",
+          "url": "https://twitter.com/search?q=Dobes",
+          "tweet_count": ""
+        },
+        {
+          "name": "Brazil",
+          "url": "https://twitter.com/search?q=Brazil",
+          "tweet_count": "65K"
+        },
+        {
+          "name": "Huska",
+          "url": "https://twitter.com/search?q=Huska",
+          "tweet_count": ""
+        },
+        {
+          "name": "Seyi Vibez",
+          "url": "https://twitter.com/search?q=Seyi%20Vibez",
+          "tweet_count": "114K"
+        },
+        {
+          "name": "Anthony Davis",
+          "url": "https://twitter.com/search?q=Anthony%20Davis",
+          "tweet_count": "91K"
+        },
+        {
+          "name": "Berube",
+          "url": "https://twitter.com/search?q=Berube",
+          "tweet_count": ""
+        },
+        {
+          "name": "Norway",
+          "url": "https://twitter.com/search?q=Norway",
+          "tweet_count": "20K"
+        },
+        {
+          "name": "#Leafs",
+          "url": "https://twitter.com/search?q=%23Leafs",
+          "tweet_count": ""
+        },
+        {
+          "name": "#BalamiAirBusForBAT",
+          "url": "https://twitter.com/search?q=%23BalamiAirBusForBAT",
+          "tweet_count": ""
+        },
+        {
+          "name": "Democrats",
+          "url": "https://twitter.com/search?q=Democrats",
+          "tweet_count": "232K"
+        },
+        {
+          "name": "Rubio",
+          "url": "https://twitter.com/search?q=Rubio",
+          "tweet_count": "196K"
+        },
+        {
+          "name": "Good Wednesday",
+          "url": "https://twitter.com/search?q=Good%20Wednesday",
+          "tweet_count": ""
+        },
+        {
+          "name": "Cole Reschny",
+          "url": "https://twitter.com/search?q=Cole%20Reschny",
+          "tweet_count": ""
+        },
+        {
+          "name": "Select",
+          "url": "https://twitter.com/search?q=Select",
+          "tweet_count": "21K"
+        },
+        {
+          "name": "Mar-a-Lago",
+          "url": "https://twitter.com/search?q=Mar-a-Lago",
+          "tweet_count": "73K"
+        },
+        {
+          "name": "Everton",
+          "url": "https://twitter.com/search?q=Everton",
+          "tweet_count": "50K"
+        }
+      ]
+    },
+    {
+      "time": "Wed Dec 30 2026 17:28:17 GMT+0000 (Coordinated Universal Time)",
+      "epoch": 1798651697.52,
+      "trends": [
+        {
+          "name": "Cuba",
+          "url": "https://twitter.com/search?q=Cuba",
+          "tweet_count": "3.1M"
+        },
+        {
+          "name": "Trump",
+          "url": "https://twitter.com/search?q=Trump",
+          "tweet_count": "1.9M"
+        },
+        {
+          "name": "Draymond",
+          "url": "https://twitter.com/search?q=Draymond",
+          "tweet_count": "204K"
+        },
+        {
+          "name": "America",
+          "url": "https://twitter.com/search?q=America",
+          "tweet_count": "612K"
+        },
+        {
+          "name": "Castro",
+          "url": "https://twitter.com/search?q=Castro",
+          "tweet_count": "277K"
+        },
+        {
+          "name": "Russia",
+          "url": "https://twitter.com/search?q=Russia",
+          "tweet_count": "196K"
+        },
+        {
+          "name": "Happy New Year",
+          "url": "https://twitter.com/search?q=Happy%20New%20Year",
+          "tweet_count": "145K"
+        },
+        {
+          "name": "The US",
+          "url": "https://twitter.com/search?q=The%20US",
+          "tweet_count": "291K"
+        },
+        {
+          "name": "Schumer",
+          "url": "https://twitter.com/search?q=Schumer",
+          "tweet_count": "119K"
+        },
+        {
+          "name": "Havana",
+          "url": "https://twitter.com/search?q=Havana",
+          "tweet_count": "121K"
+        },
+        {
+          "name": "Communism",
+          "url": "https://twitter.com/search?q=Communism",
+          "tweet_count": "117K"
+        },
+        {
+          "name": "Venezuela",
+          "url": "https://twitter.com/search?q=Venezuela",
+          "tweet_count": "222K"
+        },
+        {
+          "name": "#Dazeimages",
+          "url": "https://twitter.com/search?q=%23Dazeimages",
+          "tweet_count": ""
+        },
+        {
+          "name": "Epstein",
+          "url": "https://twitter.com/search?q=Epstein",
+          "tweet_count": "311K"
+        },
+        {
+          "name": "Fetterman",
+          "url": "https://twitter.com/search?q=Fetterman",
+          "tweet_count": "75K"
+        },
+        {
+          "name": "Gallant",
+          "url": "https://twitter.com/search?q=Gallant",
+          "tweet_count": ""
+        },
+        {
+          "name": "Josh Brown",
+          "url": "https://twitter.com/search?q=Josh%20Brown",
+          "tweet_count": ""
+        },
+        {
+          "name": "Engstrom",
+          "url": "https://twitter.com/search?q=Engstrom",
+          "tweet_count": ""
+        },
+        {
+          "name": "MAID",
+          "url": "https://twitter.com/search?q=MAID",
+          "tweet_count": "32K"
+        },
+        {
+          "name": "Alaska",
+          "url": "https://twitter.com/search?q=Alaska",
+          "tweet_count": "24K"
+        },
+        {
+          "name": "Florida",
+          "url": "https://twitter.com/search?q=Florida",
+          "tweet_count": "154K"
+        },
+        {
+          "name": "Select",
+          "url": "https://twitter.com/search?q=Select",
+          "tweet_count": "21K"
+        },
+        {
+          "name": "baekhyun",
+          "url": "https://twitter.com/search?q=baekhyun",
+          "tweet_count": "198K"
+        },
+        {
+          "name": "Taiwan",
+          "url": "https://twitter.com/search?q=Taiwan",
+          "tweet_count": "57K"
+        },
+        {
+          "name": "Easton Cowan",
+          "url": "https://twitter.com/search?q=Easton%20Cowan",
+          "tweet_count": ""
+        },
+        {
+          "name": "Heiskanen",
+          "url": "https://twitter.com/search?q=Heiskanen",
+          "tweet_count": ""
+        },
+        {
+          "name": "North Korea",
+          "url": "https://twitter.com/search?q=North%20Korea",
+          "tweet_count": "22K"
+        },
+        {
+          "name": "Miami",
+          "url": "https://twitter.com/search?q=Miami",
+          "tweet_count": "181K"
+        },
+        {
+          "name": "Batista",
+          "url": "https://twitter.com/search?q=Batista",
+          "tweet_count": "30K"
+        },
+        {
+          "name": "UNICEF",
+          "url": "https://twitter.com/search?q=UNICEF",
+          "tweet_count": "42K"
+        },
+        {
+          "name": "Louisville",
+          "url": "https://twitter.com/search?q=Louisville",
+          "tweet_count": ""
+        },
+        {
+          "name": "Dobes",
+          "url": "https://twitter.com/search?q=Dobes",
+          "tweet_count": ""
+        },
+        {
+          "name": "Seyi Vibez",
+          "url": "https://twitter.com/search?q=Seyi%20Vibez",
+          "tweet_count": "109K"
+        },
+        {
+          "name": "Doug Ford",
+          "url": "https://twitter.com/search?q=Doug%20Ford",
+          "tweet_count": ""
+        },
+        {
+          "name": "Neeraj Datta",
+          "url": "https://twitter.com/search?q=Neeraj%20Datta",
+          "tweet_count": ""
+        },
+        {
+          "name": "Rubio",
+          "url": "https://twitter.com/search?q=Rubio",
+          "tweet_count": "199K"
+        },
+        {
+          "name": "Dragon Day",
+          "url": "https://twitter.com/search?q=Dragon%20Day",
+          "tweet_count": ""
+        },
+        {
+          "name": "Maddox Schultz",
+          "url": "https://twitter.com/search?q=Maddox%20Schultz",
+          "tweet_count": ""
+        },
+        {
+          "name": "#Leafs",
+          "url": "https://twitter.com/search?q=%23Leafs",
+          "tweet_count": ""
+        },
+        {
+          "name": "#BalamiAirBusForBAT",
+          "url": "https://twitter.com/search?q=%23BalamiAirBusForBAT",
+          "tweet_count": ""
+        },
+        {
+          "name": "Mar-a-Lago",
+          "url": "https://twitter.com/search?q=Mar-a-Lago",
+          "tweet_count": "71K"
+        },
+        {
+          "name": "Norway",
+          "url": "https://twitter.com/search?q=Norway",
+          "tweet_count": "19K"
+        },
+        {
+          "name": "Democrats",
+          "url": "https://twitter.com/search?q=Democrats",
+          "tweet_count": "235K"
+        },
+        {
+          "name": "Brazil",
+          "url": "https://twitter.com/search?q=Brazil",
+          "tweet_count": "64K"
+        },
+        {
+          "name": "Anthony Davis",
+          "url": "https://twitter.com/search?q=Anthony%20Davis",
+          "tweet_count": "90K"
+        },
+        {
+          "name": "Good Wednesday",
+          "url": "https://twitter.com/search?q=Good%20Wednesday",
+          "tweet_count": ""
+        },
+        {
+          "name": "Commies",
+          "url": "https://twitter.com/search?q=Commies",
+          "tweet_count": "25K"
+        },
+        {
+          "name": "#WorldJuniors",
+          "url": "https://twitter.com/search?q=%23WorldJuniors",
+          "tweet_count": ""
+        },
+        {
+          "name": "Everton",
+          "url": "https://twitter.com/search?q=Everton",
+          "tweet_count": "51K"
+        },
+        {
+          "name": "Cole Reschny",
+          "url": "https://twitter.com/search?q=Cole%20Reschny",
+          "tweet_count": ""
+        }
+      ]
+    },
+    {
+      "time": "Wed Dec 30 2026 16:36:17 GMT+0000 (Coordinated Universal Time)",
+      "epoch": 1798648577.145,
+      "trends": [
+        {
+          "name": "Cuba",
+          "url": "https://twitter.com/search?q=Cuba",
+          "tweet_count": "3.1M"
+        },
+        {
+          "name": "Trump",
+          "url": "https://twitter.com/search?q=Trump",
+          "tweet_count": "1.9M"
+        },
+        {
+          "name": "#Dazeimages",
+          "url": "https://twitter.com/search?q=%23Dazeimages",
+          "tweet_count": ""
+        },
+        {
+          "name": "Draymond",
+          "url": "https://twitter.com/search?q=Draymond",
+          "tweet_count": "202K"
+        },
+        {
+          "name": "America",
+          "url": "https://twitter.com/search?q=America",
+          "tweet_count": "616K"
+        },
+        {
+          "name": "Castro",
+          "url": "https://twitter.com/search?q=Castro",
+          "tweet_count": "282K"
+        },
+        {
+          "name": "Russia",
+          "url": "https://twitter.com/search?q=Russia",
+          "tweet_count": "198K"
+        },
+        {
+          "name": "The US",
+          "url": "https://twitter.com/search?q=The%20US",
+          "tweet_count": "296K"
+        },
+        {
+          "name": "Schumer",
+          "url": "https://twitter.com/search?q=Schumer",
+          "tweet_count": "115K"
+        },
+        {
+          "name": "Havana",
+          "url": "https://twitter.com/search?q=Havana",
+          "tweet_count": "126K"
+        },
+        {
+          "name": "Communism",
+          "url": "https://twitter.com/search?q=Communism",
+          "tweet_count": "119K"
+        },
+        {
+          "name": "Venezuela",
+          "url": "https://twitter.com/search?q=Venezuela",
+          "tweet_count": "226K"
+        },
+        {
+          "name": "Happy New Year",
+          "url": "https://twitter.com/search?q=Happy%20New%20Year",
+          "tweet_count": "141K"
+        },
+        {
+          "name": "Gallant",
+          "url": "https://twitter.com/search?q=Gallant",
+          "tweet_count": ""
+        },
+        {
+          "name": "Epstein",
+          "url": "https://twitter.com/search?q=Epstein",
+          "tweet_count": "316K"
+        },
+        {
+          "name": "Fetterman",
+          "url": "https://twitter.com/search?q=Fetterman",
+          "tweet_count": "72K"
+        },
+        {
+          "name": "Engstrom",
+          "url": "https://twitter.com/search?q=Engstrom",
+          "tweet_count": ""
+        },
+        {
+          "name": "Florida",
+          "url": "https://twitter.com/search?q=Florida",
+          "tweet_count": "157K"
+        },
+        {
+          "name": "Alaska",
+          "url": "https://twitter.com/search?q=Alaska",
+          "tweet_count": "24K"
+        },
+        {
+          "name": "MAID",
+          "url": "https://twitter.com/search?q=MAID",
+          "tweet_count": "32K"
+        },
+        {
+          "name": "Josh Brown",
+          "url": "https://twitter.com/search?q=Josh%20Brown",
+          "tweet_count": ""
+        },
+        {
+          "name": "Taiwan",
+          "url": "https://twitter.com/search?q=Taiwan",
+          "tweet_count": "56K"
+        },
+        {
+          "name": "Easton Cowan",
+          "url": "https://twitter.com/search?q=Easton%20Cowan",
+          "tweet_count": ""
+        },
+        {
+          "name": "baekhyun",
+          "url": "https://twitter.com/search?q=baekhyun",
+          "tweet_count": "193K"
+        },
+        {
+          "name": "Select",
+          "url": "https://twitter.com/search?q=Select",
+          "tweet_count": "20K"
+        },
+        {
+          "name": "Seyi Vibez",
+          "url": "https://twitter.com/search?q=Seyi%20Vibez",
+          "tweet_count": "104K"
+        },
+        {
+          "name": "Miami",
+          "url": "https://twitter.com/search?q=Miami",
+          "tweet_count": "185K"
+        },
+        {
+          "name": "Dobes",
+          "url": "https://twitter.com/search?q=Dobes",
+          "tweet_count": ""
+        },
+        {
+          "name": "Fort McMurray",
+          "url": "https://twitter.com/search?q=Fort%20McMurray",
+          "tweet_count": ""
+        },
+        {
+          "name": "North Korea",
+          "url": "https://twitter.com/search?q=North%20Korea",
+          "tweet_count": "21K"
+        },
+        {
+          "name": "Heiskanen",
+          "url": "https://twitter.com/search?q=Heiskanen",
+          "tweet_count": ""
+        },
+        {
+          "name": "Batista",
+          "url": "https://twitter.com/search?q=Batista",
+          "tweet_count": "31K"
+        },
+        {
+          "name": "Starshield",
+          "url": "https://twitter.com/search?q=Starshield",
+          "tweet_count": ""
+        },
+        {
+          "name": "Mar-a-Lago",
+          "url": "https://twitter.com/search?q=Mar-a-Lago",
+          "tweet_count": "69K"
+        },
+        {
+          "name": "Norway",
+          "url": "https://twitter.com/search?q=Norway",
+          "tweet_count": "18K"
+        },
+        {
+          "name": "Dragon Day",
+          "url": "https://twitter.com/search?q=Dragon%20Day",
+          "tweet_count": ""
+        },
+        {
+          "name": "#WorldJuniors",
+          "url": "https://twitter.com/search?q=%23WorldJuniors",
+          "tweet_count": ""
+        },
+        {
+          "name": "Commies",
+          "url": "https://twitter.com/search?q=Commies",
+          "tweet_count": "25K"
+        },
+        {
+          "name": "UNICEF",
+          "url": "https://twitter.com/search?q=UNICEF",
+          "tweet_count": "41K"
+        },
+        {
+          "name": "Cole Reschny",
+          "url": "https://twitter.com/search?q=Cole%20Reschny",
+          "tweet_count": ""
+        },
+        {
+          "name": "Huska",
+          "url": "https://twitter.com/search?q=Huska",
+          "tweet_count": ""
+        },
+        {
+          "name": "Maddox Schultz",
+          "url": "https://twitter.com/search?q=Maddox%20Schultz",
+          "tweet_count": ""
+        },
+        {
+          "name": "#Leafs",
+          "url": "https://twitter.com/search?q=%23Leafs",
+          "tweet_count": ""
+        },
+        {
+          "name": "#BalamiAirBusForBAT",
+          "url": "https://twitter.com/search?q=%23BalamiAirBusForBAT",
+          "tweet_count": ""
+        },
+        {
+          "name": "Neeraj Datta",
+          "url": "https://twitter.com/search?q=Neeraj%20Datta",
+          "tweet_count": ""
+        },
+        {
+          "name": "Democrats",
+          "url": "https://twitter.com/search?q=Democrats",
+          "tweet_count": "238K"
+        },
+        {
+          "name": "Envy",
+          "url": "https://twitter.com/search?q=Envy",
+          "tweet_count": "18K"
+        },
+        {
+          "name": "Anthony Davis",
+          "url": "https://twitter.com/search?q=Anthony%20Davis",
+          "tweet_count": "89K"
+        },
+        {
+          "name": "Beckett Hamilton",
+          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
+          "tweet_count": ""
+        },
+        {
+          "name": "Berube",
+          "url": "https://twitter.com/search?q=Berube",
+          "tweet_count": ""
+        }
+      ]
+    },
+    {
+      "time": "Wed Dec 30 2026 15:44:16 GMT+0000 (Coordinated Universal Time)",
+      "epoch": 1798645456.143,
+      "trends": [
+        {
+          "name": "Cuba",
+          "url": "https://twitter.com/search?q=Cuba",
+          "tweet_count": "3.2M"
+        },
+        {
+          "name": "Trump",
+          "url": "https://twitter.com/search?q=Trump",
+          "tweet_count": "1.9M"
+        },
+        {
+          "name": "#BalamiAirBusForBAT",
+          "url": "https://twitter.com/search?q=%23BalamiAirBusForBAT",
+          "tweet_count": ""
+        },
+        {
+          "name": "Draymond",
+          "url": "https://twitter.com/search?q=Draymond",
+          "tweet_count": "200K"
+        },
+        {
+          "name": "America",
+          "url": "https://twitter.com/search?q=America",
+          "tweet_count": "621K"
+        },
+        {
+          "name": "Castro",
+          "url": "https://twitter.com/search?q=Castro",
+          "tweet_count": "286K"
+        },
+        {
+          "name": "Russia",
+          "url": "https://twitter.com/search?q=Russia",
+          "tweet_count": "200K"
+        },
+        {
+          "name": "The US",
+          "url": "https://twitter.com/search?q=The%20US",
+          "tweet_count": "302K"
+        },
+        {
+          "name": "Havana",
+          "url": "https://twitter.com/search?q=Havana",
+          "tweet_count": "133K"
+        },
+        {
+          "name": "Schumer",
+          "url": "https://twitter.com/search?q=Schumer",
+          "tweet_count": "111K"
+        },
+        {
+          "name": "Communism",
+          "url": "https://twitter.com/search?q=Communism",
+          "tweet_count": "122K"
+        },
+        {
+          "name": "Venezuela",
+          "url": "https://twitter.com/search?q=Venezuela",
+          "tweet_count": "230K"
+        },
+        {
+          "name": "Gallant",
+          "url": "https://twitter.com/search?q=Gallant",
+          "tweet_count": ""
+        },
+        {
+          "name": "Epstein",
+          "url": "https://twitter.com/search?q=Epstein",
+          "tweet_count": "320K"
+        },
+        {
+          "name": "Happy New Year",
+          "url": "https://twitter.com/search?q=Happy%20New%20Year",
+          "tweet_count": "136K"
+        },
+        {
+          "name": "Fetterman",
+          "url": "https://twitter.com/search?q=Fetterman",
+          "tweet_count": "70K"
+        },
+        {
+          "name": "Engstrom",
+          "url": "https://twitter.com/search?q=Engstrom",
+          "tweet_count": ""
+        },
+        {
+          "name": "Florida",
+          "url": "https://twitter.com/search?q=Florida",
+          "tweet_count": "159K"
+        },
+        {
+          "name": "Alaska",
+          "url": "https://twitter.com/search?q=Alaska",
+          "tweet_count": "25K"
+        },
+        {
+          "name": "MAID",
+          "url": "https://twitter.com/search?q=MAID",
+          "tweet_count": "32K"
+        },
+        {
+          "name": "Taiwan",
+          "url": "https://twitter.com/search?q=Taiwan",
+          "tweet_count": "55K"
+        },
+        {
+          "name": "Easton Cowan",
+          "url": "https://twitter.com/search?q=Easton%20Cowan",
+          "tweet_count": ""
+        },
+        {
+          "name": "Miami",
+          "url": "https://twitter.com/search?q=Miami",
+          "tweet_count": "188K"
+        },
+        {
+          "name": "baekhyun",
+          "url": "https://twitter.com/search?q=baekhyun",
+          "tweet_count": "186K"
+        },
+        {
+          "name": "Seyi Vibez",
+          "url": "https://twitter.com/search?q=Seyi%20Vibez",
+          "tweet_count": "99K"
+        },
+        {
+          "name": "Dobes",
+          "url": "https://twitter.com/search?q=Dobes",
+          "tweet_count": ""
+        },
+        {
+          "name": "North Korea",
+          "url": "https://twitter.com/search?q=North%20Korea",
+          "tweet_count": "21K"
+        },
+        {
+          "name": "Batista",
+          "url": "https://twitter.com/search?q=Batista",
+          "tweet_count": "31K"
+        },
+        {
+          "name": "heiskanen",
+          "url": "https://twitter.com/search?q=heiskanen",
+          "tweet_count": ""
+        },
+        {
+          "name": "#WorldJuniors",
+          "url": "https://twitter.com/search?q=%23WorldJuniors",
+          "tweet_count": ""
+        },
+        {
+          "name": "Everton",
+          "url": "https://twitter.com/search?q=Everton",
+          "tweet_count": "52K"
+        },
+        {
+          "name": "Envy",
+          "url": "https://twitter.com/search?q=Envy",
+          "tweet_count": "18K"
+        },
+        {
+          "name": "Commies",
+          "url": "https://twitter.com/search?q=Commies",
+          "tweet_count": "26K"
+        },
+        {
+          "name": "Norway",
+          "url": "https://twitter.com/search?q=Norway",
+          "tweet_count": "18K"
+        },
+        {
+          "name": "Beckett Hamilton",
+          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
+          "tweet_count": ""
+        },
+        {
+          "name": "Anthony Davis",
+          "url": "https://twitter.com/search?q=Anthony%20Davis",
+          "tweet_count": "88K"
+        },
+        {
+          "name": "Mar-a-Lago",
+          "url": "https://twitter.com/search?q=Mar-a-Lago",
+          "tweet_count": "66K"
+        },
+        {
+          "name": "UNICEF",
+          "url": "https://twitter.com/search?q=UNICEF",
+          "tweet_count": "39K"
+        },
+        {
+          "name": "Cole Reschny",
+          "url": "https://twitter.com/search?q=Cole%20Reschny",
+          "tweet_count": ""
+        },
+        {
+          "name": "#HappyBirthdayTaehyung",
+          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
+          "tweet_count": "152K"
+        },
+        {
+          "name": "Mike Waltz",
+          "url": "https://twitter.com/search?q=Mike%20Waltz",
+          "tweet_count": "85K"
+        },
+        {
+          "name": "Maddox Schultz",
+          "url": "https://twitter.com/search?q=Maddox%20Schultz",
+          "tweet_count": ""
+        },
+        {
+          "name": "Berube",
+          "url": "https://twitter.com/search?q=Berube",
+          "tweet_count": ""
+        },
+        {
+          "name": "#Leafs",
+          "url": "https://twitter.com/search?q=%23Leafs",
+          "tweet_count": ""
+        },
+        {
+          "name": "La Presse",
+          "url": "https://twitter.com/search?q=La%20Presse",
+          "tweet_count": ""
+        },
+        {
+          "name": "Democrats",
+          "url": "https://twitter.com/search?q=Democrats",
+          "tweet_count": "241K"
+        },
+        {
+          "name": "Rubio",
+          "url": "https://twitter.com/search?q=Rubio",
+          "tweet_count": "208K"
+        },
+        {
+          "name": "CUPE",
+          "url": "https://twitter.com/search?q=CUPE",
+          "tweet_count": ""
+        },
+        {
+          "name": "Josh Brown",
+          "url": "https://twitter.com/search?q=Josh%20Brown",
+          "tweet_count": ""
+        },
+        {
+          "name": "Neeraj Datta",
+          "url": "https://twitter.com/search?q=Neeraj%20Datta",
+          "tweet_count": ""
+        }
+      ]
+    },
+    {
+      "time": "Wed Dec 30 2026 14:52:14 GMT+0000 (Coordinated Universal Time)",
+      "epoch": 1798642334.048,
+      "trends": [
+        {
+          "name": "Cuba",
+          "url": "https://twitter.com/search?q=Cuba",
+          "tweet_count": "3.3M"
+        },
+        {
+          "name": "Trump",
+          "url": "https://twitter.com/search?q=Trump",
+          "tweet_count": "1.9M"
+        },
+        {
+          "name": "#AJpickleballng",
+          "url": "https://twitter.com/search?q=%23AJpickleballng",
+          "tweet_count": ""
+        },
+        {
+          "name": "#BalamiAirBusForBAT",
+          "url": "https://twitter.com/search?q=%23BalamiAirBusForBAT",
+          "tweet_count": ""
+        },
+        {
+          "name": "Draymond",
+          "url": "https://twitter.com/search?q=Draymond",
+          "tweet_count": "197K"
+        },
+        {
+          "name": "Castro",
+          "url": "https://twitter.com/search?q=Castro",
+          "tweet_count": "292K"
+        },
+        {
+          "name": "America",
+          "url": "https://twitter.com/search?q=America",
+          "tweet_count": "625K"
+        },
+        {
+          "name": "Russia",
+          "url": "https://twitter.com/search?q=Russia",
+          "tweet_count": "202K"
+        },
+        {
+          "name": "The US",
+          "url": "https://twitter.com/search?q=The%20US",
+          "tweet_count": "307K"
+        },
+        {
+          "name": "Havana",
+          "url": "https://twitter.com/search?q=Havana",
+          "tweet_count": "138K"
+        },
+        {
+          "name": "Communism",
+          "url": "https://twitter.com/search?q=Communism",
+          "tweet_count": "125K"
+        },
+        {
+          "name": "Schumer",
+          "url": "https://twitter.com/search?q=Schumer",
+          "tweet_count": "108K"
+        },
+        {
+          "name": "Gallant",
+          "url": "https://twitter.com/search?q=Gallant",
+          "tweet_count": ""
+        },
+        {
+          "name": "Venezuela",
+          "url": "https://twitter.com/search?q=Venezuela",
+          "tweet_count": "234K"
+        },
+        {
+          "name": "Epstein",
+          "url": "https://twitter.com/search?q=Epstein",
+          "tweet_count": "324K"
+        },
+        {
+          "name": "Florida",
+          "url": "https://twitter.com/search?q=Florida",
+          "tweet_count": "161K"
+        },
+        {
+          "name": "Engstrom",
+          "url": "https://twitter.com/search?q=Engstrom",
+          "tweet_count": ""
+        },
+        {
+          "name": "Fetterman",
+          "url": "https://twitter.com/search?q=Fetterman",
+          "tweet_count": "67K"
+        },
+        {
+          "name": "Happy New Year",
+          "url": "https://twitter.com/search?q=Happy%20New%20Year",
+          "tweet_count": "132K"
+        },
+        {
+          "name": "Alaska",
+          "url": "https://twitter.com/search?q=Alaska",
+          "tweet_count": "25K"
+        },
+        {
+          "name": "Miami",
+          "url": "https://twitter.com/search?q=Miami",
+          "tweet_count": "193K"
+        },
+        {
+          "name": "Easton Cowan",
+          "url": "https://twitter.com/search?q=Easton%20Cowan",
+          "tweet_count": ""
+        },
+        {
+          "name": "Seyi Vibez",
+          "url": "https://twitter.com/search?q=Seyi%20Vibez",
+          "tweet_count": "93K"
+        },
+        {
+          "name": "Taiwan",
+          "url": "https://twitter.com/search?q=Taiwan",
+          "tweet_count": "55K"
+        },
+        {
+          "name": "MAID",
+          "url": "https://twitter.com/search?q=MAID",
+          "tweet_count": "32K"
+        },
+        {
+          "name": "Dobes",
+          "url": "https://twitter.com/search?q=Dobes",
+          "tweet_count": ""
+        },
+        {
+          "name": "baekhyun",
+          "url": "https://twitter.com/search?q=baekhyun",
+          "tweet_count": "180K"
+        },
+        {
+          "name": "Good Wednesday",
+          "url": "https://twitter.com/search?q=Good%20Wednesday",
+          "tweet_count": ""
+        },
+        {
+          "name": "Batista",
+          "url": "https://twitter.com/search?q=Batista",
+          "tweet_count": "32K"
+        },
+        {
+          "name": "North Korea",
+          "url": "https://twitter.com/search?q=North%20Korea",
+          "tweet_count": "20K"
+        },
+        {
+          "name": "#WorldJuniors",
+          "url": "https://twitter.com/search?q=%23WorldJuniors",
+          "tweet_count": ""
+        },
+        {
+          "name": "heiskanen",
+          "url": "https://twitter.com/search?q=heiskanen",
+          "tweet_count": ""
+        },
+        {
+          "name": "Envy",
+          "url": "https://twitter.com/search?q=Envy",
+          "tweet_count": "18K"
+        },
+        {
+          "name": "Greaves",
+          "url": "https://twitter.com/search?q=Greaves",
+          "tweet_count": ""
+        },
+        {
+          "name": "kelli",
+          "url": "https://twitter.com/search?q=kelli",
+          "tweet_count": ""
+        },
+        {
+          "name": "Everton",
+          "url": "https://twitter.com/search?q=Everton",
+          "tweet_count": "53K"
+        },
+        {
+          "name": "Commies",
+          "url": "https://twitter.com/search?q=Commies",
+          "tweet_count": "27K"
+        },
+        {
+          "name": "Norway",
+          "url": "https://twitter.com/search?q=Norway",
+          "tweet_count": "17K"
+        },
+        {
+          "name": "Anthony Davis",
+          "url": "https://twitter.com/search?q=Anthony%20Davis",
+          "tweet_count": "87K"
+        },
+        {
+          "name": "Rubio",
+          "url": "https://twitter.com/search?q=Rubio",
+          "tweet_count": "213K"
+        },
+        {
+          "name": "Beckett Hamilton",
+          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
+          "tweet_count": ""
+        },
+        {
+          "name": "Cole Reschny",
+          "url": "https://twitter.com/search?q=Cole%20Reschny",
+          "tweet_count": ""
+        },
+        {
+          "name": "Warriors",
+          "url": "https://twitter.com/search?q=Warriors",
+          "tweet_count": "160K"
+        },
+        {
+          "name": "Mar-a-Lago",
+          "url": "https://twitter.com/search?q=Mar-a-Lago",
+          "tweet_count": "64K"
+        },
+        {
+          "name": "Vietnam",
+          "url": "https://twitter.com/search?q=Vietnam",
+          "tweet_count": "40K"
+        },
+        {
+          "name": "#HappyBirthdayTaehyung",
+          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
+          "tweet_count": "180K"
+        },
+        {
+          "name": "Mike Waltz",
+          "url": "https://twitter.com/search?q=Mike%20Waltz",
+          "tweet_count": "85K"
+        },
+        {
+          "name": "UNICEF",
+          "url": "https://twitter.com/search?q=UNICEF",
+          "tweet_count": "37K"
+        },
+        {
+          "name": "Bob Rae",
+          "url": "https://twitter.com/search?q=Bob%20Rae",
+          "tweet_count": ""
+        },
+        {
+          "name": "Maddox Schultz",
+          "url": "https://twitter.com/search?q=Maddox%20Schultz",
+          "tweet_count": ""
+        }
+      ]
+    },
+    {
+      "time": "Wed Dec 30 2026 14:00:15 GMT+0000 (Coordinated Universal Time)",
+      "epoch": 1798639215.618,
+      "trends": [
+        {
+          "name": "Cuba",
+          "url": "https://twitter.com/search?q=Cuba",
+          "tweet_count": "3.4M"
+        },
+        {
+          "name": "Trump",
+          "url": "https://twitter.com/search?q=Trump",
+          "tweet_count": "2M"
+        },
+        {
+          "name": "#BalamiAirBusForBAT",
+          "url": "https://twitter.com/search?q=%23BalamiAirBusForBAT",
+          "tweet_count": ""
+        },
+        {
+          "name": "#AJpickleballng",
+          "url": "https://twitter.com/search?q=%23AJpickleballng",
+          "tweet_count": ""
+        },
+        {
+          "name": "Draymond",
+          "url": "https://twitter.com/search?q=Draymond",
+          "tweet_count": "195K"
+        },
+        {
+          "name": "Castro",
+          "url": "https://twitter.com/search?q=Castro",
+          "tweet_count": "297K"
+        },
+        {
+          "name": "America",
+          "url": "https://twitter.com/search?q=America",
+          "tweet_count": "629K"
+        },
+        {
+          "name": "The US",
+          "url": "https://twitter.com/search?q=The%20US",
+          "tweet_count": "311K"
+        },
+        {
+          "name": "Russia",
+          "url": "https://twitter.com/search?q=Russia",
+          "tweet_count": "203K"
+        },
+        {
+          "name": "Havana",
+          "url": "https://twitter.com/search?q=Havana",
+          "tweet_count": "144K"
+        },
+        {
+          "name": "Iran",
+          "url": "https://twitter.com/search?q=Iran",
+          "tweet_count": "342K"
+        },
+        {
+          "name": "Communism",
+          "url": "https://twitter.com/search?q=Communism",
+          "tweet_count": "127K"
+        },
+        {
+          "name": "Gallant",
+          "url": "https://twitter.com/search?q=Gallant",
+          "tweet_count": ""
+        },
+        {
+          "name": "Venezuela",
+          "url": "https://twitter.com/search?q=Venezuela",
+          "tweet_count": "237K"
+        },
+        {
+          "name": "Schumer",
+          "url": "https://twitter.com/search?q=Schumer",
+          "tweet_count": "104K"
+        },
+        {
+          "name": "Epstein",
+          "url": "https://twitter.com/search?q=Epstein",
+          "tweet_count": "330K"
+        },
+        {
+          "name": "Florida",
+          "url": "https://twitter.com/search?q=Florida",
+          "tweet_count": "161K"
+        },
+        {
+          "name": "Easton Cowan",
+          "url": "https://twitter.com/search?q=Easton%20Cowan",
+          "tweet_count": ""
+        },
+        {
+          "name": "Fetterman",
+          "url": "https://twitter.com/search?q=Fetterman",
+          "tweet_count": "64K"
+        },
+        {
+          "name": "Alaska",
+          "url": "https://twitter.com/search?q=Alaska",
+          "tweet_count": "25K"
+        },
+        {
+          "name": "Engstrom",
+          "url": "https://twitter.com/search?q=Engstrom",
+          "tweet_count": ""
+        },
+        {
+          "name": "Good Wednesday",
+          "url": "https://twitter.com/search?q=Good%20Wednesday",
+          "tweet_count": ""
+        },
+        {
+          "name": "Happy New Year",
+          "url": "https://twitter.com/search?q=Happy%20New%20Year",
+          "tweet_count": "131K"
+        },
+        {
+          "name": "Seyi Vibez",
+          "url": "https://twitter.com/search?q=Seyi%20Vibez",
+          "tweet_count": "86K"
+        },
+        {
+          "name": "Miami",
+          "url": "https://twitter.com/search?q=Miami",
+          "tweet_count": "197K"
+        },
+        {
+          "name": "Taiwan",
+          "url": "https://twitter.com/search?q=Taiwan",
+          "tweet_count": "55K"
+        },
+        {
+          "name": "Dobes",
+          "url": "https://twitter.com/search?q=Dobes",
+          "tweet_count": ""
+        },
+        {
+          "name": "baekhyun",
+          "url": "https://twitter.com/search?q=baekhyun",
+          "tweet_count": "173K"
+        },
+        {
+          "name": "MAID",
+          "url": "https://twitter.com/search?q=MAID",
+          "tweet_count": "32K"
+        },
+        {
+          "name": "#WorldJuniors",
+          "url": "https://twitter.com/search?q=%23WorldJuniors",
+          "tweet_count": ""
+        },
+        {
+          "name": "New Year's Eve",
+          "url": "https://twitter.com/search?q=New%20Year's%20Eve",
+          "tweet_count": "46K"
+        },
+        {
+          "name": "North Korea",
+          "url": "https://twitter.com/search?q=North%20Korea",
+          "tweet_count": "20K"
+        },
+        {
+          "name": "#WWENXT",
+          "url": "https://twitter.com/search?q=%23WWENXT",
+          "tweet_count": ""
+        },
+        {
+          "name": "heiskanen",
+          "url": "https://twitter.com/search?q=heiskanen",
+          "tweet_count": ""
+        },
+        {
+          "name": "Batista",
+          "url": "https://twitter.com/search?q=Batista",
+          "tweet_count": "32K"
+        },
+        {
+          "name": "Envy",
+          "url": "https://twitter.com/search?q=Envy",
+          "tweet_count": "18K"
+        },
+        {
+          "name": "greaves",
+          "url": "https://twitter.com/search?q=greaves",
+          "tweet_count": ""
+        },
+        {
+          "name": "Anthony Davis",
+          "url": "https://twitter.com/search?q=Anthony%20Davis",
+          "tweet_count": "86K"
+        },
+        {
+          "name": "Warriors",
+          "url": "https://twitter.com/search?q=Warriors",
+          "tweet_count": "159K"
+        },
+        {
+          "name": "Commies",
+          "url": "https://twitter.com/search?q=Commies",
+          "tweet_count": "27K"
+        },
+        {
+          "name": "Kelli",
+          "url": "https://twitter.com/search?q=Kelli",
+          "tweet_count": ""
+        },
+        {
+          "name": "Everton",
+          "url": "https://twitter.com/search?q=Everton",
+          "tweet_count": "53K"
+        },
+        {
+          "name": "Rubio",
+          "url": "https://twitter.com/search?q=Rubio",
+          "tweet_count": "218K"
+        },
+        {
+          "name": "Malhotra",
+          "url": "https://twitter.com/search?q=Malhotra",
+          "tweet_count": ""
+        },
+        {
+          "name": "Norway",
+          "url": "https://twitter.com/search?q=Norway",
+          "tweet_count": "17K"
+        },
+        {
+          "name": "Bob Rae",
+          "url": "https://twitter.com/search?q=Bob%20Rae",
+          "tweet_count": ""
+        },
+        {
+          "name": "BECKETT HAMILTON",
+          "url": "https://twitter.com/search?q=BECKETT%20HAMILTON",
+          "tweet_count": ""
+        },
+        {
+          "name": "Cole Reschny",
+          "url": "https://twitter.com/search?q=Cole%20Reschny",
+          "tweet_count": ""
+        },
+        {
+          "name": "Berube",
+          "url": "https://twitter.com/search?q=Berube",
+          "tweet_count": ""
+        },
+        {
+          "name": "Vietnam",
+          "url": "https://twitter.com/search?q=Vietnam",
+          "tweet_count": "39K"
+        }
+      ]
+    },
+    {
+      "time": "Wed Dec 30 2026 13:08:16 GMT+0000 (Coordinated Universal Time)",
+      "epoch": 1798636096.077,
+      "trends": [
+        {
+          "name": "Cuba",
+          "url": "https://twitter.com/search?q=Cuba",
+          "tweet_count": "3.5M"
+        },
+        {
+          "name": "Trump",
+          "url": "https://twitter.com/search?q=Trump",
+          "tweet_count": "2M"
+        },
+        {
+          "name": "#AJpickleballng",
+          "url": "https://twitter.com/search?q=%23AJpickleballng",
+          "tweet_count": ""
+        },
+        {
+          "name": "Draymond",
+          "url": "https://twitter.com/search?q=Draymond",
+          "tweet_count": "193K"
+        },
+        {
+          "name": "Castro",
+          "url": "https://twitter.com/search?q=Castro",
+          "tweet_count": "301K"
+        },
+        {
+          "name": "America",
+          "url": "https://twitter.com/search?q=America",
+          "tweet_count": "632K"
+        },
+        {
+          "name": "The US",
+          "url": "https://twitter.com/search?q=The%20US",
+          "tweet_count": "315K"
+        },
+        {
+          "name": "Russia",
+          "url": "https://twitter.com/search?q=Russia",
+          "tweet_count": "204K"
+        },
+        {
+          "name": "Havana",
+          "url": "https://twitter.com/search?q=Havana",
+          "tweet_count": "150K"
+        },
+        {
+          "name": "Iran",
+          "url": "https://twitter.com/search?q=Iran",
+          "tweet_count": "343K"
+        },
+        {
+          "name": "Communist",
+          "url": "https://twitter.com/search?q=Communist",
+          "tweet_count": "279K"
+        },
+        {
+          "name": "Gallant",
+          "url": "https://twitter.com/search?q=Gallant",
+          "tweet_count": ""
+        },
+        {
+          "name": "Venezuela",
+          "url": "https://twitter.com/search?q=Venezuela",
+          "tweet_count": "238K"
+        },
+        {
+          "name": "Schumer",
+          "url": "https://twitter.com/search?q=Schumer",
+          "tweet_count": "101K"
+        },
+        {
+          "name": "Epstein",
+          "url": "https://twitter.com/search?q=Epstein",
+          "tweet_count": "336K"
+        },
+        {
+          "name": "Florida",
+          "url": "https://twitter.com/search?q=Florida",
+          "tweet_count": "162K"
+        },
+        {
+          "name": "Alaska",
+          "url": "https://twitter.com/search?q=Alaska",
+          "tweet_count": "26K"
+        },
+        {
+          "name": "Good Wednesday",
+          "url": "https://twitter.com/search?q=Good%20Wednesday",
+          "tweet_count": ""
+        },
+        {
+          "name": "Easton Cowan",
+          "url": "https://twitter.com/search?q=Easton%20Cowan",
+          "tweet_count": ""
+        },
+        {
+          "name": "Fetterman",
+          "url": "https://twitter.com/search?q=Fetterman",
+          "tweet_count": "62K"
+        },
+        {
+          "name": "Engstrom",
+          "url": "https://twitter.com/search?q=Engstrom",
+          "tweet_count": ""
+        },
+        {
+          "name": "Miami",
+          "url": "https://twitter.com/search?q=Miami",
+          "tweet_count": "200K"
+        },
+        {
+          "name": "Happy New Year",
+          "url": "https://twitter.com/search?q=Happy%20New%20Year",
+          "tweet_count": "132K"
+        },
+        {
+          "name": "Taiwan",
+          "url": "https://twitter.com/search?q=Taiwan",
+          "tweet_count": "55K"
+        },
+        {
+          "name": "Kelli",
+          "url": "https://twitter.com/search?q=Kelli",
+          "tweet_count": ""
+        },
+        {
+          "name": "Dobes",
+          "url": "https://twitter.com/search?q=Dobes",
+          "tweet_count": ""
+        },
+        {
+          "name": "#WorldJuniors",
+          "url": "https://twitter.com/search?q=%23WorldJuniors",
+          "tweet_count": ""
+        },
+        {
+          "name": "baekhyun",
+          "url": "https://twitter.com/search?q=baekhyun",
+          "tweet_count": "166K"
+        },
+        {
+          "name": "North Korea",
+          "url": "https://twitter.com/search?q=North%20Korea",
+          "tweet_count": "20K"
+        },
+        {
+          "name": "MAID",
+          "url": "https://twitter.com/search?q=MAID",
+          "tweet_count": "31K"
+        },
+        {
+          "name": "#WWENXT",
+          "url": "https://twitter.com/search?q=%23WWENXT",
+          "tweet_count": ""
+        },
+        {
+          "name": "heiskanen",
+          "url": "https://twitter.com/search?q=heiskanen",
+          "tweet_count": ""
+        },
+        {
+          "name": "Maddox Schultz",
+          "url": "https://twitter.com/search?q=Maddox%20Schultz",
+          "tweet_count": ""
+        },
+        {
+          "name": "Batista",
+          "url": "https://twitter.com/search?q=Batista",
+          "tweet_count": "33K"
+        },
+        {
+          "name": "PrizePicks",
+          "url": "https://twitter.com/search?q=PrizePicks",
+          "tweet_count": ""
+        },
+        {
+          "name": "Commies",
+          "url": "https://twitter.com/search?q=Commies",
+          "tweet_count": "28K"
+        },
+        {
+          "name": "beckett hamilton",
+          "url": "https://twitter.com/search?q=beckett%20hamilton",
+          "tweet_count": ""
+        },
+        {
+          "name": "Dima Zhilkin",
+          "url": "https://twitter.com/search?q=Dima%20Zhilkin",
+          "tweet_count": ""
+        },
+        {
+          "name": "Greaves",
+          "url": "https://twitter.com/search?q=Greaves",
+          "tweet_count": ""
+        },
+        {
+          "name": "Anthony Davis",
+          "url": "https://twitter.com/search?q=Anthony%20Davis",
+          "tweet_count": "86K"
+        },
+        {
+          "name": "COLE RESCHNY",
+          "url": "https://twitter.com/search?q=COLE%20RESCHNY",
+          "tweet_count": ""
+        },
+        {
+          "name": "Warriors",
+          "url": "https://twitter.com/search?q=Warriors",
+          "tweet_count": "158K"
+        },
+        {
+          "name": "Norway",
+          "url": "https://twitter.com/search?q=Norway",
+          "tweet_count": "16K"
+        },
+        {
+          "name": "Mike Waltz",
+          "url": "https://twitter.com/search?q=Mike%20Waltz",
+          "tweet_count": "83K"
+        },
+        {
+          "name": "Rubio",
+          "url": "https://twitter.com/search?q=Rubio",
+          "tweet_count": "223K"
+        },
+        {
+          "name": "Everton",
+          "url": "https://twitter.com/search?q=Everton",
+          "tweet_count": "53K"
+        },
+        {
+          "name": "Malhotra",
+          "url": "https://twitter.com/search?q=Malhotra",
+          "tweet_count": ""
+        },
+        {
+          "name": "Bob Rae",
+          "url": "https://twitter.com/search?q=Bob%20Rae",
+          "tweet_count": ""
+        },
+        {
+          "name": "Seyi",
+          "url": "https://twitter.com/search?q=Seyi",
+          "tweet_count": "160K"
+        },
+        {
+          "name": "berube",
+          "url": "https://twitter.com/search?q=berube",
+          "tweet_count": ""
+        }
+      ]
+    },
+    {
+      "time": "Wed Dec 30 2026 12:16:19 GMT+0000 (Coordinated Universal Time)",
+      "epoch": 1798632979.034,
+      "trends": [
+        {
+          "name": "Cuba",
+          "url": "https://twitter.com/search?q=Cuba",
+          "tweet_count": "3.5M"
+        },
+        {
+          "name": "Trump",
+          "url": "https://twitter.com/search?q=Trump",
+          "tweet_count": "2M"
+        },
+        {
+          "name": "Draymond",
+          "url": "https://twitter.com/search?q=Draymond",
+          "tweet_count": "191K"
+        },
+        {
+          "name": "Castro",
+          "url": "https://twitter.com/search?q=Castro",
+          "tweet_count": "305K"
+        },
+        {
+          "name": "America",
+          "url": "https://twitter.com/search?q=America",
+          "tweet_count": "636K"
+        },
+        {
+          "name": "The US",
+          "url": "https://twitter.com/search?q=The%20US",
+          "tweet_count": "319K"
+        },
+        {
+          "name": "Russia",
+          "url": "https://twitter.com/search?q=Russia",
+          "tweet_count": "205K"
+        },
+        {
+          "name": "Havana",
+          "url": "https://twitter.com/search?q=Havana",
+          "tweet_count": "154K"
+        },
+        {
+          "name": "Iran",
+          "url": "https://twitter.com/search?q=Iran",
+          "tweet_count": "344K"
+        },
+        {
+          "name": "Communist",
+          "url": "https://twitter.com/search?q=Communist",
+          "tweet_count": "283K"
+        },
+        {
+          "name": "Gallant",
+          "url": "https://twitter.com/search?q=Gallant",
+          "tweet_count": ""
+        },
+        {
+          "name": "Venezuela",
+          "url": "https://twitter.com/search?q=Venezuela",
+          "tweet_count": "241K"
+        },
+        {
+          "name": "Schumer",
+          "url": "https://twitter.com/search?q=Schumer",
+          "tweet_count": "98K"
+        },
+        {
+          "name": "Epstein",
+          "url": "https://twitter.com/search?q=Epstein",
+          "tweet_count": "342K"
+        },
+        {
+          "name": "Florida",
+          "url": "https://twitter.com/search?q=Florida",
+          "tweet_count": "162K"
+        },
+        {
+          "name": "Engstrom",
+          "url": "https://twitter.com/search?q=Engstrom",
+          "tweet_count": ""
+        },
+        {
+          "name": "Alaska",
+          "url": "https://twitter.com/search?q=Alaska",
+          "tweet_count": "26K"
+        },
+        {
+          "name": "easton cowan",
+          "url": "https://twitter.com/search?q=easton%20cowan",
+          "tweet_count": ""
+        },
+        {
+          "name": "Fetterman",
+          "url": "https://twitter.com/search?q=Fetterman",
+          "tweet_count": "60K"
+        },
+        {
+          "name": "Miami",
+          "url": "https://twitter.com/search?q=Miami",
+          "tweet_count": "203K"
+        },
+        {
+          "name": "Taiwan",
+          "url": "https://twitter.com/search?q=Taiwan",
+          "tweet_count": "54K"
+        },
+        {
+          "name": "Happy New Year",
+          "url": "https://twitter.com/search?q=Happy%20New%20Year",
+          "tweet_count": "128K"
+        },
+        {
+          "name": "Bob Rae",
+          "url": "https://twitter.com/search?q=Bob%20Rae",
+          "tweet_count": ""
+        },
+        {
+          "name": "Dobes",
+          "url": "https://twitter.com/search?q=Dobes",
+          "tweet_count": ""
+        },
+        {
+          "name": "#WorldJuniors",
+          "url": "https://twitter.com/search?q=%23WorldJuniors",
+          "tweet_count": ""
+        },
+        {
+          "name": "Warriors",
+          "url": "https://twitter.com/search?q=Warriors",
+          "tweet_count": "158K"
+        },
+        {
+          "name": "baekhyun",
+          "url": "https://twitter.com/search?q=baekhyun",
+          "tweet_count": "159K"
+        },
+        {
+          "name": "Anthony Davis",
+          "url": "https://twitter.com/search?q=Anthony%20Davis",
+          "tweet_count": "85K"
+        },
+        {
+          "name": "North Korea",
+          "url": "https://twitter.com/search?q=North%20Korea",
+          "tweet_count": "19K"
+        },
+        {
+          "name": "#WWENXT",
+          "url": "https://twitter.com/search?q=%23WWENXT",
+          "tweet_count": ""
+        },
+        {
+          "name": "Batista",
+          "url": "https://twitter.com/search?q=Batista",
+          "tweet_count": "33K"
+        },
+        {
+          "name": "MAID",
+          "url": "https://twitter.com/search?q=MAID",
+          "tweet_count": "31K"
+        },
+        {
+          "name": "heiskanen",
+          "url": "https://twitter.com/search?q=heiskanen",
+          "tweet_count": ""
+        },
+        {
+          "name": "Maddox Schultz",
+          "url": "https://twitter.com/search?q=Maddox%20Schultz",
+          "tweet_count": ""
+        },
+        {
+          "name": "Everton",
+          "url": "https://twitter.com/search?q=Everton",
+          "tweet_count": "54K"
+        },
+        {
+          "name": "Commies",
+          "url": "https://twitter.com/search?q=Commies",
+          "tweet_count": "28K"
+        },
+        {
+          "name": "Beckett Hamilton",
+          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
+          "tweet_count": ""
+        },
+        {
+          "name": "Dima Zhilkin",
+          "url": "https://twitter.com/search?q=Dima%20Zhilkin",
+          "tweet_count": ""
+        },
+        {
+          "name": "Greaves",
+          "url": "https://twitter.com/search?q=Greaves",
+          "tweet_count": ""
+        },
+        {
+          "name": "COLE RESCHNY",
+          "url": "https://twitter.com/search?q=COLE%20RESCHNY",
+          "tweet_count": ""
+        },
+        {
+          "name": "Seyi",
+          "url": "https://twitter.com/search?q=Seyi",
+          "tweet_count": "148K"
+        },
+        {
+          "name": "Norway",
+          "url": "https://twitter.com/search?q=Norway",
+          "tweet_count": "16K"
+        },
+        {
+          "name": "Mike Waltz",
+          "url": "https://twitter.com/search?q=Mike%20Waltz",
+          "tweet_count": "83K"
+        },
+        {
+          "name": "cupe",
+          "url": "https://twitter.com/search?q=cupe",
+          "tweet_count": ""
+        },
+        {
+          "name": "Rubio",
+          "url": "https://twitter.com/search?q=Rubio",
+          "tweet_count": "226K"
+        },
+        {
+          "name": "Malhotra",
+          "url": "https://twitter.com/search?q=Malhotra",
+          "tweet_count": ""
+        },
+        {
+          "name": "#HappyBirthdayTaehyung",
+          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
+          "tweet_count": "181K"
+        },
+        {
+          "name": "Vietnam",
+          "url": "https://twitter.com/search?q=Vietnam",
+          "tweet_count": "39K"
+        },
+        {
+          "name": "UNICEF",
+          "url": "https://twitter.com/search?q=UNICEF",
+          "tweet_count": "31K"
+        },
+        {
+          "name": "Berube",
+          "url": "https://twitter.com/search?q=Berube",
+          "tweet_count": ""
+        }
+      ]
+    },
     {
       "time": "Wed Dec 30 2026 11:24:21 GMT+0000 (Coordinated Universal Time)",
       "epoch": 1798629861.795,
@@ -3841,2610 +6145,299 @@
           "tweet_count": "39K"
         }
       ]
-    },
-    {
-      "time": "Tue Dec 29 2026 22:18:26 GMT+0000 (Coordinated Universal Time)",
-      "epoch": 1798582706.136,
-      "trends": [
-        {
-          "name": "Cuba",
-          "url": "https://twitter.com/search?q=Cuba",
-          "tweet_count": "4.7M"
-        },
-        {
-          "name": "Trump",
-          "url": "https://twitter.com/search?q=Trump",
-          "tweet_count": "2.4M"
-        },
-        {
-          "name": "Draymond",
-          "url": "https://twitter.com/search?q=Draymond",
-          "tweet_count": "110K"
-        },
-        {
-          "name": "Castro",
-          "url": "https://twitter.com/search?q=Castro",
-          "tweet_count": "323K"
-        },
-        {
-          "name": "The US",
-          "url": "https://twitter.com/search?q=The%20US",
-          "tweet_count": "384K"
-        },
-        {
-          "name": "Havana",
-          "url": "https://twitter.com/search?q=Havana",
-          "tweet_count": "251K"
-        },
-        {
-          "name": "China",
-          "url": "https://twitter.com/search?q=China",
-          "tweet_count": "368K"
-        },
-        {
-          "name": "Communist",
-          "url": "https://twitter.com/search?q=Communist",
-          "tweet_count": "340K"
-        },
-        {
-          "name": "Venezuela",
-          "url": "https://twitter.com/search?q=Venezuela",
-          "tweet_count": "295K"
-        },
-        {
-          "name": "Everton",
-          "url": "https://twitter.com/search?q=Everton",
-          "tweet_count": "41K"
-        },
-        {
-          "name": "Bob Rae",
-          "url": "https://twitter.com/search?q=Bob%20Rae",
-          "tweet_count": ""
-        },
-        {
-          "name": "Taiwan",
-          "url": "https://twitter.com/search?q=Taiwan",
-          "tweet_count": "67K"
-        },
-        {
-          "name": "Florida",
-          "url": "https://twitter.com/search?q=Florida",
-          "tweet_count": "178K"
-        },
-        {
-          "name": "Epstein",
-          "url": "https://twitter.com/search?q=Epstein",
-          "tweet_count": "453K"
-        },
-        {
-          "name": "Warriors",
-          "url": "https://twitter.com/search?q=Warriors",
-          "tweet_count": "127K"
-        },
-        {
-          "name": "Gallant",
-          "url": "https://twitter.com/search?q=Gallant",
-          "tweet_count": ""
-        },
-        {
-          "name": "Alaska",
-          "url": "https://twitter.com/search?q=Alaska",
-          "tweet_count": "30K"
-        },
-        {
-          "name": "Semenyo",
-          "url": "https://twitter.com/search?q=Semenyo",
-          "tweet_count": ""
-        },
-        {
-          "name": "Fetterman",
-          "url": "https://twitter.com/search?q=Fetterman",
-          "tweet_count": "16K"
-        },
-        {
-          "name": "Maddox Schultz",
-          "url": "https://twitter.com/search?q=Maddox%20Schultz",
-          "tweet_count": ""
-        },
-        {
-          "name": "Steph",
-          "url": "https://twitter.com/search?q=Steph",
-          "tweet_count": "61K"
-        },
-        {
-          "name": "Rulli",
-          "url": "https://twitter.com/search?q=Rulli",
-          "tweet_count": "13K"
-        },
-        {
-          "name": "Sammy Nelson",
-          "url": "https://twitter.com/search?q=Sammy%20Nelson",
-          "tweet_count": ""
-        },
-        {
-          "name": "Schumer",
-          "url": "https://twitter.com/search?q=Schumer",
-          "tweet_count": "39K"
-        },
-        {
-          "name": "Anthony Davis",
-          "url": "https://twitter.com/search?q=Anthony%20Davis",
-          "tweet_count": "63K"
-        },
-        {
-          "name": "Batista",
-          "url": "https://twitter.com/search?q=Batista",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Wizards",
-          "url": "https://twitter.com/search?q=Wizards",
-          "tweet_count": "73K"
-        },
-        {
-          "name": "Rubio",
-          "url": "https://twitter.com/search?q=Rubio",
-          "tweet_count": "293K"
-        },
-        {
-          "name": "Porzingis",
-          "url": "https://twitter.com/search?q=Porzingis",
-          "tweet_count": "10K"
-        },
-        {
-          "name": "Commies",
-          "url": "https://twitter.com/search?q=Commies",
-          "tweet_count": "35K"
-        },
-        {
-          "name": "Engstrom",
-          "url": "https://twitter.com/search?q=Engstrom",
-          "tweet_count": ""
-        },
-        {
-          "name": "MAID",
-          "url": "https://twitter.com/search?q=MAID",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "Washington",
-          "url": "https://twitter.com/search?q=Washington",
-          "tweet_count": "148K"
-        },
-        {
-          "name": "Vietnam",
-          "url": "https://twitter.com/search?q=Vietnam",
-          "tweet_count": "40K"
-        },
-        {
-          "name": "North Korea",
-          "url": "https://twitter.com/search?q=North%20Korea",
-          "tweet_count": "18K"
-        },
-        {
-          "name": "Josh Brown",
-          "url": "https://twitter.com/search?q=Josh%20Brown",
-          "tweet_count": ""
-        },
-        {
-          "name": "Hull",
-          "url": "https://twitter.com/search?q=Hull",
-          "tweet_count": "26K"
-        },
-        {
-          "name": "Leeds",
-          "url": "https://twitter.com/search?q=Leeds",
-          "tweet_count": "26K"
-        },
-        {
-          "name": "International",
-          "url": "https://twitter.com/search?q=International",
-          "tweet_count": "249K"
-        },
-        {
-          "name": "Marmoush",
-          "url": "https://twitter.com/search?q=Marmoush",
-          "tweet_count": "16K"
-        },
-        {
-          "name": "Happy New Year",
-          "url": "https://twitter.com/search?q=Happy%20New%20Year",
-          "tweet_count": "99K"
-        },
-        {
-          "name": "Sabonis",
-          "url": "https://twitter.com/search?q=Sabonis",
-          "tweet_count": ""
-        },
-        {
-          "name": "Monroe Doctrine",
-          "url": "https://twitter.com/search?q=Monroe%20Doctrine",
-          "tweet_count": ""
-        },
-        {
-          "name": "Mike Waltz",
-          "url": "https://twitter.com/search?q=Mike%20Waltz",
-          "tweet_count": "58K"
-        },
-        {
-          "name": "Porro",
-          "url": "https://twitter.com/search?q=Porro",
-          "tweet_count": "16K"
-        },
-        {
-          "name": "Cobalt",
-          "url": "https://twitter.com/search?q=Cobalt",
-          "tweet_count": "32K"
-        },
-        {
-          "name": "Gibbs",
-          "url": "https://twitter.com/search?q=Gibbs",
-          "tweet_count": "39K"
-        },
-        {
-          "name": "Beckett Hamilton",
-          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
-          "tweet_count": ""
-        },
-        {
-          "name": "Brighton",
-          "url": "https://twitter.com/search?q=Brighton",
-          "tweet_count": "33K"
-        },
-        {
-          "name": "Olamide",
-          "url": "https://twitter.com/search?q=Olamide",
-          "tweet_count": "144K"
-        }
-      ]
-    },
-    {
-      "time": "Tue Dec 29 2026 21:26:17 GMT+0000 (Coordinated Universal Time)",
-      "epoch": 1798579577.42,
-      "trends": [
-        {
-          "name": "Cuba",
-          "url": "https://twitter.com/search?q=Cuba",
-          "tweet_count": "4.9M"
-        },
-        {
-          "name": "Trump",
-          "url": "https://twitter.com/search?q=Trump",
-          "tweet_count": "2.5M"
-        },
-        {
-          "name": "Draymond",
-          "url": "https://twitter.com/search?q=Draymond",
-          "tweet_count": "98K"
-        },
-        {
-          "name": "Castro",
-          "url": "https://twitter.com/search?q=Castro",
-          "tweet_count": "321K"
-        },
-        {
-          "name": "The US",
-          "url": "https://twitter.com/search?q=The%20US",
-          "tweet_count": "393K"
-        },
-        {
-          "name": "Havana",
-          "url": "https://twitter.com/search?q=Havana",
-          "tweet_count": "266K"
-        },
-        {
-          "name": "China",
-          "url": "https://twitter.com/search?q=China",
-          "tweet_count": "372K"
-        },
-        {
-          "name": "Venezuela",
-          "url": "https://twitter.com/search?q=Venezuela",
-          "tweet_count": "302K"
-        },
-        {
-          "name": "Communist",
-          "url": "https://twitter.com/search?q=Communist",
-          "tweet_count": "343K"
-        },
-        {
-          "name": "Warriors",
-          "url": "https://twitter.com/search?q=Warriors",
-          "tweet_count": "119K"
-        },
-        {
-          "name": "Bob Rae",
-          "url": "https://twitter.com/search?q=Bob%20Rae",
-          "tweet_count": ""
-        },
-        {
-          "name": "Everton",
-          "url": "https://twitter.com/search?q=Everton",
-          "tweet_count": "35K"
-        },
-        {
-          "name": "Taiwan",
-          "url": "https://twitter.com/search?q=Taiwan",
-          "tweet_count": "68K"
-        },
-        {
-          "name": "Florida",
-          "url": "https://twitter.com/search?q=Florida",
-          "tweet_count": "181K"
-        },
-        {
-          "name": "Epstein",
-          "url": "https://twitter.com/search?q=Epstein",
-          "tweet_count": "466K"
-        },
-        {
-          "name": "Gallant",
-          "url": "https://twitter.com/search?q=Gallant",
-          "tweet_count": ""
-        },
-        {
-          "name": "Steph",
-          "url": "https://twitter.com/search?q=Steph",
-          "tweet_count": "58K"
-        },
-        {
-          "name": "Anthony Davis",
-          "url": "https://twitter.com/search?q=Anthony%20Davis",
-          "tweet_count": "58K"
-        },
-        {
-          "name": "Alaska",
-          "url": "https://twitter.com/search?q=Alaska",
-          "tweet_count": "30K"
-        },
-        {
-          "name": "Maddox Schultz",
-          "url": "https://twitter.com/search?q=Maddox%20Schultz",
-          "tweet_count": ""
-        },
-        {
-          "name": "Wizards",
-          "url": "https://twitter.com/search?q=Wizards",
-          "tweet_count": "68K"
-        },
-        {
-          "name": "Batista",
-          "url": "https://twitter.com/search?q=Batista",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Rulli",
-          "url": "https://twitter.com/search?q=Rulli",
-          "tweet_count": "11K"
-        },
-        {
-          "name": "Rubio",
-          "url": "https://twitter.com/search?q=Rubio",
-          "tweet_count": "304K"
-        },
-        {
-          "name": "Commies",
-          "url": "https://twitter.com/search?q=Commies",
-          "tweet_count": "36K"
-        },
-        {
-          "name": "Brighton",
-          "url": "https://twitter.com/search?q=Brighton",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "Porzingis",
-          "url": "https://twitter.com/search?q=Porzingis",
-          "tweet_count": ""
-        },
-        {
-          "name": "Vietnam",
-          "url": "https://twitter.com/search?q=Vietnam",
-          "tweet_count": "41K"
-        },
-        {
-          "name": "Moody",
-          "url": "https://twitter.com/search?q=Moody",
-          "tweet_count": "20K"
-        },
-        {
-          "name": "Fetterman",
-          "url": "https://twitter.com/search?q=Fetterman",
-          "tweet_count": "11K"
-        },
-        {
-          "name": "MAID",
-          "url": "https://twitter.com/search?q=MAID",
-          "tweet_count": "28K"
-        },
-        {
-          "name": "Washington",
-          "url": "https://twitter.com/search?q=Washington",
-          "tweet_count": "148K"
-        },
-        {
-          "name": "Engstrom",
-          "url": "https://twitter.com/search?q=Engstrom",
-          "tweet_count": ""
-        },
-        {
-          "name": "North Korea",
-          "url": "https://twitter.com/search?q=North%20Korea",
-          "tweet_count": "17K"
-        },
-        {
-          "name": "Sabonis",
-          "url": "https://twitter.com/search?q=Sabonis",
-          "tweet_count": ""
-        },
-        {
-          "name": "International",
-          "url": "https://twitter.com/search?q=International",
-          "tweet_count": "253K"
-        },
-        {
-          "name": "Marmoush",
-          "url": "https://twitter.com/search?q=Marmoush",
-          "tweet_count": "15K"
-        },
-        {
-          "name": "Monroe Doctrine",
-          "url": "https://twitter.com/search?q=Monroe%20Doctrine",
-          "tweet_count": ""
-        },
-        {
-          "name": "Happy New Year",
-          "url": "https://twitter.com/search?q=Happy%20New%20Year",
-          "tweet_count": "99K"
-        },
-        {
-          "name": "Gibbs",
-          "url": "https://twitter.com/search?q=Gibbs",
-          "tweet_count": "40K"
-        },
-        {
-          "name": "Schumer",
-          "url": "https://twitter.com/search?q=Schumer",
-          "tweet_count": "33K"
-        },
-        {
-          "name": "Cobalt",
-          "url": "https://twitter.com/search?q=Cobalt",
-          "tweet_count": "33K"
-        },
-        {
-          "name": "Beckett Hamilton",
-          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
-          "tweet_count": ""
-        },
-        {
-          "name": "Olamide",
-          "url": "https://twitter.com/search?q=Olamide",
-          "tweet_count": "145K"
-        },
-        {
-          "name": "Mike Waltz",
-          "url": "https://twitter.com/search?q=Mike%20Waltz",
-          "tweet_count": "53K"
-        },
-        {
-          "name": "Giants",
-          "url": "https://twitter.com/search?q=Giants",
-          "tweet_count": "82K"
-        },
-        {
-          "name": "lana",
-          "url": "https://twitter.com/search?q=lana",
-          "tweet_count": "133K"
-        },
-        {
-          "name": "États-Unis",
-          "url": "https://twitter.com/search?q=%C3%89tats-Unis",
-          "tweet_count": "47K"
-        },
-        {
-          "name": "Nabers",
-          "url": "https://twitter.com/search?q=Nabers",
-          "tweet_count": "21K"
-        },
-        {
-          "name": "Poole",
-          "url": "https://twitter.com/search?q=Poole",
-          "tweet_count": ""
-        }
-      ]
-    },
-    {
-      "time": "Tue Dec 29 2026 20:34:23 GMT+0000 (Coordinated Universal Time)",
-      "epoch": 1798576463.931,
-      "trends": [
-        {
-          "name": "Cuba",
-          "url": "https://twitter.com/search?q=Cuba",
-          "tweet_count": "5M"
-        },
-        {
-          "name": "Draymond",
-          "url": "https://twitter.com/search?q=Draymond",
-          "tweet_count": "82K"
-        },
-        {
-          "name": "Trump",
-          "url": "https://twitter.com/search?q=Trump",
-          "tweet_count": "2.6M"
-        },
-        {
-          "name": "The US",
-          "url": "https://twitter.com/search?q=The%20US",
-          "tweet_count": "402K"
-        },
-        {
-          "name": "Castro",
-          "url": "https://twitter.com/search?q=Castro",
-          "tweet_count": "321K"
-        },
-        {
-          "name": "Havana",
-          "url": "https://twitter.com/search?q=Havana",
-          "tweet_count": "280K"
-        },
-        {
-          "name": "Warriors",
-          "url": "https://twitter.com/search?q=Warriors",
-          "tweet_count": "110K"
-        },
-        {
-          "name": "China",
-          "url": "https://twitter.com/search?q=China",
-          "tweet_count": "377K"
-        },
-        {
-          "name": "Communist",
-          "url": "https://twitter.com/search?q=Communist",
-          "tweet_count": "348K"
-        },
-        {
-          "name": "Venezuela",
-          "url": "https://twitter.com/search?q=Venezuela",
-          "tweet_count": "309K"
-        },
-        {
-          "name": "Anthony Davis",
-          "url": "https://twitter.com/search?q=Anthony%20Davis",
-          "tweet_count": "52K"
-        },
-        {
-          "name": "Bob Rae",
-          "url": "https://twitter.com/search?q=Bob%20Rae",
-          "tweet_count": ""
-        },
-        {
-          "name": "Steph",
-          "url": "https://twitter.com/search?q=Steph",
-          "tweet_count": "55K"
-        },
-        {
-          "name": "Wizards",
-          "url": "https://twitter.com/search?q=Wizards",
-          "tweet_count": "62K"
-        },
-        {
-          "name": "Taiwan",
-          "url": "https://twitter.com/search?q=Taiwan",
-          "tweet_count": "70K"
-        },
-        {
-          "name": "Epstein",
-          "url": "https://twitter.com/search?q=Epstein",
-          "tweet_count": "478K"
-        },
-        {
-          "name": "Florida",
-          "url": "https://twitter.com/search?q=Florida",
-          "tweet_count": "184K"
-        },
-        {
-          "name": "Gallant",
-          "url": "https://twitter.com/search?q=Gallant",
-          "tweet_count": ""
-        },
-        {
-          "name": "Alaska",
-          "url": "https://twitter.com/search?q=Alaska",
-          "tweet_count": "31K"
-        },
-        {
-          "name": "Maddox Schultz",
-          "url": "https://twitter.com/search?q=Maddox%20Schultz",
-          "tweet_count": ""
-        },
-        {
-          "name": "Batista",
-          "url": "https://twitter.com/search?q=Batista",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Rubio",
-          "url": "https://twitter.com/search?q=Rubio",
-          "tweet_count": "313K"
-        },
-        {
-          "name": "Sabonis",
-          "url": "https://twitter.com/search?q=Sabonis",
-          "tweet_count": ""
-        },
-        {
-          "name": "Commies",
-          "url": "https://twitter.com/search?q=Commies",
-          "tweet_count": "36K"
-        },
-        {
-          "name": "Marmoush",
-          "url": "https://twitter.com/search?q=Marmoush",
-          "tweet_count": "12K"
-        },
-        {
-          "name": "Porzingis",
-          "url": "https://twitter.com/search?q=Porzingis",
-          "tweet_count": ""
-        },
-        {
-          "name": "Brighton",
-          "url": "https://twitter.com/search?q=Brighton",
-          "tweet_count": "27K"
-        },
-        {
-          "name": "Washington",
-          "url": "https://twitter.com/search?q=Washington",
-          "tweet_count": "146K"
-        },
-        {
-          "name": "Golden State",
-          "url": "https://twitter.com/search?q=Golden%20State",
-          "tweet_count": "44K"
-        },
-        {
-          "name": "Vietnam",
-          "url": "https://twitter.com/search?q=Vietnam",
-          "tweet_count": "41K"
-        },
-        {
-          "name": "Moody",
-          "url": "https://twitter.com/search?q=Moody",
-          "tweet_count": "19K"
-        },
-        {
-          "name": "North Korea",
-          "url": "https://twitter.com/search?q=North%20Korea",
-          "tweet_count": "17K"
-        },
-        {
-          "name": "Waltz",
-          "url": "https://twitter.com/search?q=Waltz",
-          "tweet_count": "58K"
-        },
-        {
-          "name": "MAID",
-          "url": "https://twitter.com/search?q=MAID",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "International",
-          "url": "https://twitter.com/search?q=International",
-          "tweet_count": "258K"
-        },
-        {
-          "name": "Engstrom",
-          "url": "https://twitter.com/search?q=Engstrom",
-          "tweet_count": ""
-        },
-        {
-          "name": "Monroe Doctrine",
-          "url": "https://twitter.com/search?q=Monroe%20Doctrine",
-          "tweet_count": ""
-        },
-        {
-          "name": "Gibbs",
-          "url": "https://twitter.com/search?q=Gibbs",
-          "tweet_count": "40K"
-        },
-        {
-          "name": "Canada Roast",
-          "url": "https://twitter.com/search?q=Canada%20Roast",
-          "tweet_count": ""
-        },
-        {
-          "name": "Jimmy Butler",
-          "url": "https://twitter.com/search?q=Jimmy%20Butler",
-          "tweet_count": ""
-        },
-        {
-          "name": "Cobalt",
-          "url": "https://twitter.com/search?q=Cobalt",
-          "tweet_count": "34K"
-        },
-        {
-          "name": "La Havane",
-          "url": "https://twitter.com/search?q=La%20Havane",
-          "tweet_count": "23K"
-        },
-        {
-          "name": "Olamide",
-          "url": "https://twitter.com/search?q=Olamide",
-          "tweet_count": "145K"
-        },
-        {
-          "name": "Happy New Year",
-          "url": "https://twitter.com/search?q=Happy%20New%20Year",
-          "tweet_count": "98K"
-        },
-        {
-          "name": "Beckett Hamilton",
-          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
-          "tweet_count": ""
-        },
-        {
-          "name": "Nabers",
-          "url": "https://twitter.com/search?q=Nabers",
-          "tweet_count": "21K"
-        },
-        {
-          "name": "Dreger",
-          "url": "https://twitter.com/search?q=Dreger",
-          "tweet_count": ""
-        },
-        {
-          "name": "lana",
-          "url": "https://twitter.com/search?q=lana",
-          "tweet_count": "136K"
-        },
-        {
-          "name": "#HappyBirthdayTaehyung",
-          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
-          "tweet_count": "121K"
-        },
-        {
-          "name": "Giants",
-          "url": "https://twitter.com/search?q=Giants",
-          "tweet_count": "81K"
-        }
-      ]
-    },
-    {
-      "time": "Tue Dec 29 2026 19:42:20 GMT+0000 (Coordinated Universal Time)",
-      "epoch": 1798573340.025,
-      "trends": [
-        {
-          "name": "Cuba",
-          "url": "https://twitter.com/search?q=Cuba",
-          "tweet_count": "5.2M"
-        },
-        {
-          "name": "Draymond",
-          "url": "https://twitter.com/search?q=Draymond",
-          "tweet_count": "60K"
-        },
-        {
-          "name": "Trump",
-          "url": "https://twitter.com/search?q=Trump",
-          "tweet_count": "2.7M"
-        },
-        {
-          "name": "Warriors",
-          "url": "https://twitter.com/search?q=Warriors",
-          "tweet_count": "94K"
-        },
-        {
-          "name": "The US",
-          "url": "https://twitter.com/search?q=The%20US",
-          "tweet_count": "412K"
-        },
-        {
-          "name": "Castro",
-          "url": "https://twitter.com/search?q=Castro",
-          "tweet_count": "322K"
-        },
-        {
-          "name": "Havana",
-          "url": "https://twitter.com/search?q=Havana",
-          "tweet_count": "291K"
-        },
-        {
-          "name": "China",
-          "url": "https://twitter.com/search?q=China",
-          "tweet_count": "382K"
-        },
-        {
-          "name": "Communist",
-          "url": "https://twitter.com/search?q=Communist",
-          "tweet_count": "353K"
-        },
-        {
-          "name": "Venezuela",
-          "url": "https://twitter.com/search?q=Venezuela",
-          "tweet_count": "318K"
-        },
-        {
-          "name": "Anthony Davis",
-          "url": "https://twitter.com/search?q=Anthony%20Davis",
-          "tweet_count": "42K"
-        },
-        {
-          "name": "Steph",
-          "url": "https://twitter.com/search?q=Steph",
-          "tweet_count": "50K"
-        },
-        {
-          "name": "Bob Rae",
-          "url": "https://twitter.com/search?q=Bob%20Rae",
-          "tweet_count": ""
-        },
-        {
-          "name": "Wizards",
-          "url": "https://twitter.com/search?q=Wizards",
-          "tweet_count": "52K"
-        },
-        {
-          "name": "Epstein",
-          "url": "https://twitter.com/search?q=Epstein",
-          "tweet_count": "494K"
-        },
-        {
-          "name": "Taiwan",
-          "url": "https://twitter.com/search?q=Taiwan",
-          "tweet_count": "71K"
-        },
-        {
-          "name": "Gallant",
-          "url": "https://twitter.com/search?q=Gallant",
-          "tweet_count": ""
-        },
-        {
-          "name": "Florida",
-          "url": "https://twitter.com/search?q=Florida",
-          "tweet_count": "188K"
-        },
-        {
-          "name": "Alaska",
-          "url": "https://twitter.com/search?q=Alaska",
-          "tweet_count": "32K"
-        },
-        {
-          "name": "Maddox Schultz",
-          "url": "https://twitter.com/search?q=Maddox%20Schultz",
-          "tweet_count": ""
-        },
-        {
-          "name": "Porzingis",
-          "url": "https://twitter.com/search?q=Porzingis",
-          "tweet_count": ""
-        },
-        {
-          "name": "Golden State",
-          "url": "https://twitter.com/search?q=Golden%20State",
-          "tweet_count": "38K"
-        },
-        {
-          "name": "Moody",
-          "url": "https://twitter.com/search?q=Moody",
-          "tweet_count": "17K"
-        },
-        {
-          "name": "Rubio",
-          "url": "https://twitter.com/search?q=Rubio",
-          "tweet_count": "326K"
-        },
-        {
-          "name": "Batista",
-          "url": "https://twitter.com/search?q=Batista",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Sabonis",
-          "url": "https://twitter.com/search?q=Sabonis",
-          "tweet_count": ""
-        },
-        {
-          "name": "Commies",
-          "url": "https://twitter.com/search?q=Commies",
-          "tweet_count": "36K"
-        },
-        {
-          "name": "Reinbacher",
-          "url": "https://twitter.com/search?q=Reinbacher",
-          "tweet_count": ""
-        },
-        {
-          "name": "Vietnam",
-          "url": "https://twitter.com/search?q=Vietnam",
-          "tweet_count": "41K"
-        },
-        {
-          "name": "Engstrom",
-          "url": "https://twitter.com/search?q=Engstrom",
-          "tweet_count": ""
-        },
-        {
-          "name": "Washington",
-          "url": "https://twitter.com/search?q=Washington",
-          "tweet_count": "143K"
-        },
-        {
-          "name": "International",
-          "url": "https://twitter.com/search?q=International",
-          "tweet_count": "266K"
-        },
-        {
-          "name": "Monroe Doctrine",
-          "url": "https://twitter.com/search?q=Monroe%20Doctrine",
-          "tweet_count": ""
-        },
-        {
-          "name": "MAID",
-          "url": "https://twitter.com/search?q=MAID",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "North Korea",
-          "url": "https://twitter.com/search?q=North%20Korea",
-          "tweet_count": "17K"
-        },
-        {
-          "name": "Marmoush",
-          "url": "https://twitter.com/search?q=Marmoush",
-          "tweet_count": ""
-        },
-        {
-          "name": "Gibbs",
-          "url": "https://twitter.com/search?q=Gibbs",
-          "tweet_count": "41K"
-        },
-        {
-          "name": "Beckett Hamilton",
-          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
-          "tweet_count": ""
-        },
-        {
-          "name": "Cobalt",
-          "url": "https://twitter.com/search?q=Cobalt",
-          "tweet_count": "35K"
-        },
-        {
-          "name": "Poole",
-          "url": "https://twitter.com/search?q=Poole",
-          "tweet_count": ""
-        },
-        {
-          "name": "Dreger",
-          "url": "https://twitter.com/search?q=Dreger",
-          "tweet_count": ""
-        },
-        {
-          "name": "Latvia",
-          "url": "https://twitter.com/search?q=Latvia",
-          "tweet_count": ""
-        },
-        {
-          "name": "Nabers",
-          "url": "https://twitter.com/search?q=Nabers",
-          "tweet_count": "21K"
-        },
-        {
-          "name": "Giants",
-          "url": "https://twitter.com/search?q=Giants",
-          "tweet_count": "80K"
-        },
-        {
-          "name": "Olamide",
-          "url": "https://twitter.com/search?q=Olamide",
-          "tweet_count": "144K"
-        },
-        {
-          "name": "La Havane",
-          "url": "https://twitter.com/search?q=La%20Havane",
-          "tweet_count": "25K"
-        },
-        {
-          "name": "Lana",
-          "url": "https://twitter.com/search?q=Lana",
-          "tweet_count": "139K"
-        },
-        {
-          "name": "#HappyBirthdayTaehyung",
-          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
-          "tweet_count": "115K"
-        },
-        {
-          "name": "JJ McCarthy",
-          "url": "https://twitter.com/search?q=JJ%20McCarthy",
-          "tweet_count": "11K"
-        },
-        {
-          "name": "Afghanistan",
-          "url": "https://twitter.com/search?q=Afghanistan",
-          "tweet_count": "28K"
-        }
-      ]
-    },
-    {
-      "time": "Tue Dec 29 2026 18:50:21 GMT+0000 (Coordinated Universal Time)",
-      "epoch": 1798570221.591,
-      "trends": [
-        {
-          "name": "Cuba",
-          "url": "https://twitter.com/search?q=Cuba",
-          "tweet_count": "5.4M"
-        },
-        {
-          "name": "Draymond",
-          "url": "https://twitter.com/search?q=Draymond",
-          "tweet_count": "21K"
-        },
-        {
-          "name": "Trump",
-          "url": "https://twitter.com/search?q=Trump",
-          "tweet_count": "2.8M"
-        },
-        {
-          "name": "The US",
-          "url": "https://twitter.com/search?q=The%20US",
-          "tweet_count": "421K"
-        },
-        {
-          "name": "Havana",
-          "url": "https://twitter.com/search?q=Havana",
-          "tweet_count": "299K"
-        },
-        {
-          "name": "Castro",
-          "url": "https://twitter.com/search?q=Castro",
-          "tweet_count": "324K"
-        },
-        {
-          "name": "China",
-          "url": "https://twitter.com/search?q=China",
-          "tweet_count": "387K"
-        },
-        {
-          "name": "Communist",
-          "url": "https://twitter.com/search?q=Communist",
-          "tweet_count": "359K"
-        },
-        {
-          "name": "Venezuela",
-          "url": "https://twitter.com/search?q=Venezuela",
-          "tweet_count": "329K"
-        },
-        {
-          "name": "Warriors",
-          "url": "https://twitter.com/search?q=Warriors",
-          "tweet_count": "63K"
-        },
-        {
-          "name": "Anthony Davis",
-          "url": "https://twitter.com/search?q=Anthony%20Davis",
-          "tweet_count": "18K"
-        },
-        {
-          "name": "Bob Rae",
-          "url": "https://twitter.com/search?q=Bob%20Rae",
-          "tweet_count": ""
-        },
-        {
-          "name": "Epstein",
-          "url": "https://twitter.com/search?q=Epstein",
-          "tweet_count": "509K"
-        },
-        {
-          "name": "Taiwan",
-          "url": "https://twitter.com/search?q=Taiwan",
-          "tweet_count": "73K"
-        },
-        {
-          "name": "Gallant",
-          "url": "https://twitter.com/search?q=Gallant",
-          "tweet_count": ""
-        },
-        {
-          "name": "Florida",
-          "url": "https://twitter.com/search?q=Florida",
-          "tweet_count": "191K"
-        },
-        {
-          "name": "Maddox Schultz",
-          "url": "https://twitter.com/search?q=Maddox%20Schultz",
-          "tweet_count": ""
-        },
-        {
-          "name": "Steph",
-          "url": "https://twitter.com/search?q=Steph",
-          "tweet_count": "41K"
-        },
-        {
-          "name": "Alaska",
-          "url": "https://twitter.com/search?q=Alaska",
-          "tweet_count": "32K"
-        },
-        {
-          "name": "Engstrom",
-          "url": "https://twitter.com/search?q=Engstrom",
-          "tweet_count": ""
-        },
-        {
-          "name": "Wizards",
-          "url": "https://twitter.com/search?q=Wizards",
-          "tweet_count": "28K"
-        },
-        {
-          "name": "Rubio",
-          "url": "https://twitter.com/search?q=Rubio",
-          "tweet_count": "338K"
-        },
-        {
-          "name": "Batista",
-          "url": "https://twitter.com/search?q=Batista",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Commies",
-          "url": "https://twitter.com/search?q=Commies",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Reinbacher",
-          "url": "https://twitter.com/search?q=Reinbacher",
-          "tweet_count": ""
-        },
-        {
-          "name": "#HappyBirthdayTaehyung",
-          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
-          "tweet_count": "109K"
-        },
-        {
-          "name": "Golden State",
-          "url": "https://twitter.com/search?q=Golden%20State",
-          "tweet_count": "20K"
-        },
-        {
-          "name": "Vietnam",
-          "url": "https://twitter.com/search?q=Vietnam",
-          "tweet_count": "42K"
-        },
-        {
-          "name": "MAID",
-          "url": "https://twitter.com/search?q=MAID",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "Gibbs",
-          "url": "https://twitter.com/search?q=Gibbs",
-          "tweet_count": "41K"
-        },
-        {
-          "name": "Beckett Hamilton",
-          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
-          "tweet_count": ""
-        },
-        {
-          "name": "Monroe Doctrine",
-          "url": "https://twitter.com/search?q=Monroe%20Doctrine",
-          "tweet_count": ""
-        },
-        {
-          "name": "International",
-          "url": "https://twitter.com/search?q=International",
-          "tweet_count": "276K"
-        },
-        {
-          "name": "Latvia",
-          "url": "https://twitter.com/search?q=Latvia",
-          "tweet_count": ""
-        },
-        {
-          "name": "lana",
-          "url": "https://twitter.com/search?q=lana",
-          "tweet_count": "143K"
-        },
-        {
-          "name": "Giants",
-          "url": "https://twitter.com/search?q=Giants",
-          "tweet_count": "79K"
-        },
-        {
-          "name": "Washington",
-          "url": "https://twitter.com/search?q=Washington",
-          "tweet_count": "131K"
-        },
-        {
-          "name": "North Korea",
-          "url": "https://twitter.com/search?q=North%20Korea",
-          "tweet_count": "17K"
-        },
-        {
-          "name": "Cobalt",
-          "url": "https://twitter.com/search?q=Cobalt",
-          "tweet_count": "36K"
-        },
-        {
-          "name": "Nabers",
-          "url": "https://twitter.com/search?q=Nabers",
-          "tweet_count": "21K"
-        },
-        {
-          "name": "ethel",
-          "url": "https://twitter.com/search?q=ethel",
-          "tweet_count": "84K"
-        },
-        {
-          "name": "Mike Waltz",
-          "url": "https://twitter.com/search?q=Mike%20Waltz",
-          "tweet_count": "31K"
-        },
-        {
-          "name": "La Havane",
-          "url": "https://twitter.com/search?q=La%20Havane",
-          "tweet_count": "26K"
-        },
-        {
-          "name": "JJ McCarthy",
-          "url": "https://twitter.com/search?q=JJ%20McCarthy",
-          "tweet_count": "11K"
-        },
-        {
-          "name": "États-Unis",
-          "url": "https://twitter.com/search?q=%C3%89tats-Unis",
-          "tweet_count": "57K"
-        },
-        {
-          "name": "Kent Hughes",
-          "url": "https://twitter.com/search?q=Kent%20Hughes",
-          "tweet_count": ""
-        },
-        {
-          "name": "Olamide",
-          "url": "https://twitter.com/search?q=Olamide",
-          "tweet_count": "142K"
-        },
-        {
-          "name": "Dreger",
-          "url": "https://twitter.com/search?q=Dreger",
-          "tweet_count": ""
-        },
-        {
-          "name": "Heiskanen",
-          "url": "https://twitter.com/search?q=Heiskanen",
-          "tweet_count": ""
-        },
-        {
-          "name": "Macron",
-          "url": "https://twitter.com/search?q=Macron",
-          "tweet_count": "116K"
-        }
-      ]
-    },
-    {
-      "time": "Tue Dec 29 2026 17:58:27 GMT+0000 (Coordinated Universal Time)",
-      "epoch": 1798567107.996,
-      "trends": [
-        {
-          "name": "Cuba",
-          "url": "https://twitter.com/search?q=Cuba",
-          "tweet_count": "5.6M"
-        },
-        {
-          "name": "Trump",
-          "url": "https://twitter.com/search?q=Trump",
-          "tweet_count": "2.9M"
-        },
-        {
-          "name": "The US",
-          "url": "https://twitter.com/search?q=The%20US",
-          "tweet_count": "433K"
-        },
-        {
-          "name": "Havana",
-          "url": "https://twitter.com/search?q=Havana",
-          "tweet_count": "310K"
-        },
-        {
-          "name": "Castro",
-          "url": "https://twitter.com/search?q=Castro",
-          "tweet_count": "328K"
-        },
-        {
-          "name": "China",
-          "url": "https://twitter.com/search?q=China",
-          "tweet_count": "393K"
-        },
-        {
-          "name": "Venezuela",
-          "url": "https://twitter.com/search?q=Venezuela",
-          "tweet_count": "342K"
-        },
-        {
-          "name": "Communist",
-          "url": "https://twitter.com/search?q=Communist",
-          "tweet_count": "363K"
-        },
-        {
-          "name": "Bob Rae",
-          "url": "https://twitter.com/search?q=Bob%20Rae",
-          "tweet_count": ""
-        },
-        {
-          "name": "Epstein",
-          "url": "https://twitter.com/search?q=Epstein",
-          "tweet_count": "527K"
-        },
-        {
-          "name": "Gallant",
-          "url": "https://twitter.com/search?q=Gallant",
-          "tweet_count": ""
-        },
-        {
-          "name": "Taiwan",
-          "url": "https://twitter.com/search?q=Taiwan",
-          "tweet_count": "76K"
-        },
-        {
-          "name": "Engstrom",
-          "url": "https://twitter.com/search?q=Engstrom",
-          "tweet_count": ""
-        },
-        {
-          "name": "Florida",
-          "url": "https://twitter.com/search?q=Florida",
-          "tweet_count": "195K"
-        },
-        {
-          "name": "Maddox Schultz",
-          "url": "https://twitter.com/search?q=Maddox%20Schultz",
-          "tweet_count": ""
-        },
-        {
-          "name": "Alaska",
-          "url": "https://twitter.com/search?q=Alaska",
-          "tweet_count": "31K"
-        },
-        {
-          "name": "Rubio",
-          "url": "https://twitter.com/search?q=Rubio",
-          "tweet_count": "352K"
-        },
-        {
-          "name": "#HappyBirthdayTaehyung",
-          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
-          "tweet_count": "97K"
-        },
-        {
-          "name": "Commies",
-          "url": "https://twitter.com/search?q=Commies",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Ivan Demidov",
-          "url": "https://twitter.com/search?q=Ivan%20Demidov",
-          "tweet_count": ""
-        },
-        {
-          "name": "Reinbacher",
-          "url": "https://twitter.com/search?q=Reinbacher",
-          "tweet_count": ""
-        },
-        {
-          "name": "Batista",
-          "url": "https://twitter.com/search?q=Batista",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Gibbs",
-          "url": "https://twitter.com/search?q=Gibbs",
-          "tweet_count": "42K"
-        },
-        {
-          "name": "Beckett Hamilton",
-          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
-          "tweet_count": ""
-        },
-        {
-          "name": "MAID",
-          "url": "https://twitter.com/search?q=MAID",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "Mike Waltz",
-          "url": "https://twitter.com/search?q=Mike%20Waltz",
-          "tweet_count": "21K"
-        },
-        {
-          "name": "Monroe Doctrine",
-          "url": "https://twitter.com/search?q=Monroe%20Doctrine",
-          "tweet_count": ""
-        },
-        {
-          "name": "Giants",
-          "url": "https://twitter.com/search?q=Giants",
-          "tweet_count": "78K"
-        },
-        {
-          "name": "Latvia",
-          "url": "https://twitter.com/search?q=Latvia",
-          "tweet_count": ""
-        },
-        {
-          "name": "Vietnam",
-          "url": "https://twitter.com/search?q=Vietnam",
-          "tweet_count": "42K"
-        },
-        {
-          "name": "International",
-          "url": "https://twitter.com/search?q=International",
-          "tweet_count": "284K"
-        },
-        {
-          "name": "lana",
-          "url": "https://twitter.com/search?q=lana",
-          "tweet_count": "146K"
-        },
-        {
-          "name": "Cobalt",
-          "url": "https://twitter.com/search?q=Cobalt",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "North Korea",
-          "url": "https://twitter.com/search?q=North%20Korea",
-          "tweet_count": "17K"
-        },
-        {
-          "name": "Nabers",
-          "url": "https://twitter.com/search?q=Nabers",
-          "tweet_count": "21K"
-        },
-        {
-          "name": "ethel",
-          "url": "https://twitter.com/search?q=ethel",
-          "tweet_count": "86K"
-        },
-        {
-          "name": "La Havane",
-          "url": "https://twitter.com/search?q=La%20Havane",
-          "tweet_count": "27K"
-        },
-        {
-          "name": "Olamide",
-          "url": "https://twitter.com/search?q=Olamide",
-          "tweet_count": "138K"
-        },
-        {
-          "name": "Heiskanen",
-          "url": "https://twitter.com/search?q=Heiskanen",
-          "tweet_count": ""
-        },
-        {
-          "name": "États-Unis",
-          "url": "https://twitter.com/search?q=%C3%89tats-Unis",
-          "tweet_count": "59K"
-        },
-        {
-          "name": "JJ McCarthy",
-          "url": "https://twitter.com/search?q=JJ%20McCarthy",
-          "tweet_count": "10K"
-        },
-        {
-          "name": "Washington",
-          "url": "https://twitter.com/search?q=Washington",
-          "tweet_count": "120K"
-        },
-        {
-          "name": "As a Canadian",
-          "url": "https://twitter.com/search?q=As%20a%20Canadian",
-          "tweet_count": ""
-        },
-        {
-          "name": "#TaehyungBornToVLoved",
-          "url": "https://twitter.com/search?q=%23TaehyungBornToVLoved",
-          "tweet_count": "36K"
-        },
-        {
-          "name": "Happy New Year",
-          "url": "https://twitter.com/search?q=Happy%20New%20Year",
-          "tweet_count": "96K"
-        },
-        {
-          "name": "Congress",
-          "url": "https://twitter.com/search?q=Congress",
-          "tweet_count": "293K"
-        },
-        {
-          "name": "Macron",
-          "url": "https://twitter.com/search?q=Macron",
-          "tweet_count": "119K"
-        },
-        {
-          "name": "Western Hemisphere",
-          "url": "https://twitter.com/search?q=Western%20Hemisphere",
-          "tweet_count": "14K"
-        },
-        {
-          "name": "Afghanistan",
-          "url": "https://twitter.com/search?q=Afghanistan",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "Kent Hughes",
-          "url": "https://twitter.com/search?q=Kent%20Hughes",
-          "tweet_count": ""
-        }
-      ]
-    },
-    {
-      "time": "Tue Dec 29 2026 17:08:06 GMT+0000 (Coordinated Universal Time)",
-      "epoch": 1798564086.469,
-      "trends": [
-        {
-          "name": "Cuba",
-          "url": "https://twitter.com/search?q=Cuba",
-          "tweet_count": "5.8M"
-        },
-        {
-          "name": "Trump",
-          "url": "https://twitter.com/search?q=Trump",
-          "tweet_count": "3M"
-        },
-        {
-          "name": "The US",
-          "url": "https://twitter.com/search?q=The%20US",
-          "tweet_count": "447K"
-        },
-        {
-          "name": "Havana",
-          "url": "https://twitter.com/search?q=Havana",
-          "tweet_count": "322K"
-        },
-        {
-          "name": "Castro",
-          "url": "https://twitter.com/search?q=Castro",
-          "tweet_count": "331K"
-        },
-        {
-          "name": "China",
-          "url": "https://twitter.com/search?q=China",
-          "tweet_count": "398K"
-        },
-        {
-          "name": "Venezuela",
-          "url": "https://twitter.com/search?q=Venezuela",
-          "tweet_count": "354K"
-        },
-        {
-          "name": "Communist",
-          "url": "https://twitter.com/search?q=Communist",
-          "tweet_count": "367K"
-        },
-        {
-          "name": "Bob Rae",
-          "url": "https://twitter.com/search?q=Bob%20Rae",
-          "tweet_count": ""
-        },
-        {
-          "name": "Engstrom",
-          "url": "https://twitter.com/search?q=Engstrom",
-          "tweet_count": ""
-        },
-        {
-          "name": "Epstein",
-          "url": "https://twitter.com/search?q=Epstein",
-          "tweet_count": "547K"
-        },
-        {
-          "name": "Gallant",
-          "url": "https://twitter.com/search?q=Gallant",
-          "tweet_count": ""
-        },
-        {
-          "name": "Taiwan",
-          "url": "https://twitter.com/search?q=Taiwan",
-          "tweet_count": "78K"
-        },
-        {
-          "name": "Maddox Schultz",
-          "url": "https://twitter.com/search?q=Maddox%20Schultz",
-          "tweet_count": ""
-        },
-        {
-          "name": "Florida",
-          "url": "https://twitter.com/search?q=Florida",
-          "tweet_count": "199K"
-        },
-        {
-          "name": "Alaska",
-          "url": "https://twitter.com/search?q=Alaska",
-          "tweet_count": "31K"
-        },
-        {
-          "name": "Rubio",
-          "url": "https://twitter.com/search?q=Rubio",
-          "tweet_count": "364K"
-        },
-        {
-          "name": "Ivan Demidov",
-          "url": "https://twitter.com/search?q=Ivan%20Demidov",
-          "tweet_count": ""
-        },
-        {
-          "name": "Commies",
-          "url": "https://twitter.com/search?q=Commies",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Batista",
-          "url": "https://twitter.com/search?q=Batista",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Reinbacher",
-          "url": "https://twitter.com/search?q=Reinbacher",
-          "tweet_count": ""
-        },
-        {
-          "name": "Latvia",
-          "url": "https://twitter.com/search?q=Latvia",
-          "tweet_count": ""
-        },
-        {
-          "name": "#HappyBirthdayTaehyung",
-          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
-          "tweet_count": "83K"
-        },
-        {
-          "name": "Kent Hughes",
-          "url": "https://twitter.com/search?q=Kent%20Hughes",
-          "tweet_count": ""
-        },
-        {
-          "name": "Beckett Hamilton",
-          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
-          "tweet_count": ""
-        },
-        {
-          "name": "MAID",
-          "url": "https://twitter.com/search?q=MAID",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "Gibbs",
-          "url": "https://twitter.com/search?q=Gibbs",
-          "tweet_count": "42K"
-        },
-        {
-          "name": "Kim Taehyung",
-          "url": "https://twitter.com/search?q=Kim%20Taehyung",
-          "tweet_count": "69K"
-        },
-        {
-          "name": "Giants",
-          "url": "https://twitter.com/search?q=Giants",
-          "tweet_count": "76K"
-        },
-        {
-          "name": "lana",
-          "url": "https://twitter.com/search?q=lana",
-          "tweet_count": "149K"
-        },
-        {
-          "name": "Nabers",
-          "url": "https://twitter.com/search?q=Nabers",
-          "tweet_count": "20K"
-        },
-        {
-          "name": "La Havane",
-          "url": "https://twitter.com/search?q=La%20Havane",
-          "tweet_count": "28K"
-        },
-        {
-          "name": "Monroe Doctrine",
-          "url": "https://twitter.com/search?q=Monroe%20Doctrine",
-          "tweet_count": "10K"
-        },
-        {
-          "name": "Cobalt",
-          "url": "https://twitter.com/search?q=Cobalt",
-          "tweet_count": "39K"
-        },
-        {
-          "name": "International",
-          "url": "https://twitter.com/search?q=International",
-          "tweet_count": "288K"
-        },
-        {
-          "name": "North Korea",
-          "url": "https://twitter.com/search?q=North%20Korea",
-          "tweet_count": "18K"
-        },
-        {
-          "name": "Vietnam",
-          "url": "https://twitter.com/search?q=Vietnam",
-          "tweet_count": "42K"
-        },
-        {
-          "name": "ethel",
-          "url": "https://twitter.com/search?q=ethel",
-          "tweet_count": "89K"
-        },
-        {
-          "name": "Heiskanen",
-          "url": "https://twitter.com/search?q=Heiskanen",
-          "tweet_count": ""
-        },
-        {
-          "name": "As a Canadian",
-          "url": "https://twitter.com/search?q=As%20a%20Canadian",
-          "tweet_count": ""
-        },
-        {
-          "name": "JJ McCarthy",
-          "url": "https://twitter.com/search?q=JJ%20McCarthy",
-          "tweet_count": ""
-        },
-        {
-          "name": "Olamide",
-          "url": "https://twitter.com/search?q=Olamide",
-          "tweet_count": "133K"
-        },
-        {
-          "name": "Mike Waltz",
-          "url": "https://twitter.com/search?q=Mike%20Waltz",
-          "tweet_count": "14K"
-        },
-        {
-          "name": "Slovakia",
-          "url": "https://twitter.com/search?q=Slovakia",
-          "tweet_count": ""
-        },
-        {
-          "name": "États-Unis",
-          "url": "https://twitter.com/search?q=%C3%89tats-Unis",
-          "tweet_count": "62K"
-        },
-        {
-          "name": "Congress",
-          "url": "https://twitter.com/search?q=Congress",
-          "tweet_count": "302K"
-        },
-        {
-          "name": "Free Palestine",
-          "url": "https://twitter.com/search?q=Free%20Palestine",
-          "tweet_count": "57K"
-        },
-        {
-          "name": "Macron",
-          "url": "https://twitter.com/search?q=Macron",
-          "tweet_count": "119K"
-        },
-        {
-          "name": "Western Hemisphere",
-          "url": "https://twitter.com/search?q=Western%20Hemisphere",
-          "tweet_count": "15K"
-        },
-        {
-          "name": "Happy New Year",
-          "url": "https://twitter.com/search?q=Happy%20New%20Year",
-          "tweet_count": "95K"
-        }
-      ]
-    },
-    {
-      "time": "Tue Dec 29 2026 16:16:09 GMT+0000 (Coordinated Universal Time)",
-      "epoch": 1798560969.144,
-      "trends": [
-        {
-          "name": "Cuba",
-          "url": "https://twitter.com/search?q=Cuba",
-          "tweet_count": "6M"
-        },
-        {
-          "name": "Trump",
-          "url": "https://twitter.com/search?q=Trump",
-          "tweet_count": "3.1M"
-        },
-        {
-          "name": "The US",
-          "url": "https://twitter.com/search?q=The%20US",
-          "tweet_count": "460K"
-        },
-        {
-          "name": "Havana",
-          "url": "https://twitter.com/search?q=Havana",
-          "tweet_count": "333K"
-        },
-        {
-          "name": "Castro",
-          "url": "https://twitter.com/search?q=Castro",
-          "tweet_count": "333K"
-        },
-        {
-          "name": "China",
-          "url": "https://twitter.com/search?q=China",
-          "tweet_count": "406K"
-        },
-        {
-          "name": "Venezuela",
-          "url": "https://twitter.com/search?q=Venezuela",
-          "tweet_count": "373K"
-        },
-        {
-          "name": "Communist",
-          "url": "https://twitter.com/search?q=Communist",
-          "tweet_count": "371K"
-        },
-        {
-          "name": "Bob Rae",
-          "url": "https://twitter.com/search?q=Bob%20Rae",
-          "tweet_count": ""
-        },
-        {
-          "name": "Gallant",
-          "url": "https://twitter.com/search?q=Gallant",
-          "tweet_count": ""
-        },
-        {
-          "name": "Taiwan",
-          "url": "https://twitter.com/search?q=Taiwan",
-          "tweet_count": "81K"
-        },
-        {
-          "name": "Ivan Demidov",
-          "url": "https://twitter.com/search?q=Ivan%20Demidov",
-          "tweet_count": ""
-        },
-        {
-          "name": "Epstein",
-          "url": "https://twitter.com/search?q=Epstein",
-          "tweet_count": "566K"
-        },
-        {
-          "name": "Maddox Schultz",
-          "url": "https://twitter.com/search?q=Maddox%20Schultz",
-          "tweet_count": ""
-        },
-        {
-          "name": "Florida",
-          "url": "https://twitter.com/search?q=Florida",
-          "tweet_count": "203K"
-        },
-        {
-          "name": "#PunterClashDonPay",
-          "url": "https://twitter.com/search?q=%23PunterClashDonPay",
-          "tweet_count": ""
-        },
-        {
-          "name": "Rubio",
-          "url": "https://twitter.com/search?q=Rubio",
-          "tweet_count": "380K"
-        },
-        {
-          "name": "Alaska",
-          "url": "https://twitter.com/search?q=Alaska",
-          "tweet_count": "31K"
-        },
-        {
-          "name": "Kent Hughes",
-          "url": "https://twitter.com/search?q=Kent%20Hughes",
-          "tweet_count": ""
-        },
-        {
-          "name": "#HappyBirthdayTaehyung",
-          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
-          "tweet_count": "64K"
-        },
-        {
-          "name": "Batista",
-          "url": "https://twitter.com/search?q=Batista",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Commies",
-          "url": "https://twitter.com/search?q=Commies",
-          "tweet_count": "38K"
-        },
-        {
-          "name": "Gibbs",
-          "url": "https://twitter.com/search?q=Gibbs",
-          "tweet_count": "42K"
-        },
-        {
-          "name": "Latvia",
-          "url": "https://twitter.com/search?q=Latvia",
-          "tweet_count": ""
-        },
-        {
-          "name": "Beckett Hamilton",
-          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
-          "tweet_count": ""
-        },
-        {
-          "name": "Giants",
-          "url": "https://twitter.com/search?q=Giants",
-          "tweet_count": "73K"
-        },
-        {
-          "name": "Kim Taehyung",
-          "url": "https://twitter.com/search?q=Kim%20Taehyung",
-          "tweet_count": "64K"
-        },
-        {
-          "name": "Nabers",
-          "url": "https://twitter.com/search?q=Nabers",
-          "tweet_count": "20K"
-        },
-        {
-          "name": "Cobalt",
-          "url": "https://twitter.com/search?q=Cobalt",
-          "tweet_count": "41K"
-        },
-        {
-          "name": "International",
-          "url": "https://twitter.com/search?q=International",
-          "tweet_count": "293K"
-        },
-        {
-          "name": "Heiskanen",
-          "url": "https://twitter.com/search?q=Heiskanen",
-          "tweet_count": ""
-        },
-        {
-          "name": "lana",
-          "url": "https://twitter.com/search?q=lana",
-          "tweet_count": "152K"
-        },
-        {
-          "name": "Taco Tuesday",
-          "url": "https://twitter.com/search?q=Taco%20Tuesday",
-          "tweet_count": ""
-        },
-        {
-          "name": "La Havane",
-          "url": "https://twitter.com/search?q=La%20Havane",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "MAID",
-          "url": "https://twitter.com/search?q=MAID",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "As a Canadian",
-          "url": "https://twitter.com/search?q=As%20a%20Canadian",
-          "tweet_count": ""
-        },
-        {
-          "name": "ethel",
-          "url": "https://twitter.com/search?q=ethel",
-          "tweet_count": "91K"
-        },
-        {
-          "name": "Monroe Doctrine",
-          "url": "https://twitter.com/search?q=Monroe%20Doctrine",
-          "tweet_count": "11K"
-        },
-        {
-          "name": "North Korea",
-          "url": "https://twitter.com/search?q=North%20Korea",
-          "tweet_count": "18K"
-        },
-        {
-          "name": "Congress",
-          "url": "https://twitter.com/search?q=Congress",
-          "tweet_count": "312K"
-        },
-        {
-          "name": "Dr Pepper",
-          "url": "https://twitter.com/search?q=Dr%20Pepper",
-          "tweet_count": ""
-        },
-        {
-          "name": "Olamide",
-          "url": "https://twitter.com/search?q=Olamide",
-          "tweet_count": "128K"
-        },
-        {
-          "name": "JJ McCarthy",
-          "url": "https://twitter.com/search?q=JJ%20McCarthy",
-          "tweet_count": ""
-        },
-        {
-          "name": "Slovakia",
-          "url": "https://twitter.com/search?q=Slovakia",
-          "tweet_count": ""
-        },
-        {
-          "name": "Vietnam",
-          "url": "https://twitter.com/search?q=Vietnam",
-          "tweet_count": "43K"
-        },
-        {
-          "name": "Macron",
-          "url": "https://twitter.com/search?q=Macron",
-          "tweet_count": "119K"
-        },
-        {
-          "name": "États-Unis",
-          "url": "https://twitter.com/search?q=%C3%89tats-Unis",
-          "tweet_count": "64K"
-        },
-        {
-          "name": "Good Tuesday",
-          "url": "https://twitter.com/search?q=Good%20Tuesday",
-          "tweet_count": ""
-        },
-        {
-          "name": "Hutson",
-          "url": "https://twitter.com/search?q=Hutson",
-          "tweet_count": ""
-        },
-        {
-          "name": "#WWERaw",
-          "url": "https://twitter.com/search?q=%23WWERaw",
-          "tweet_count": "27K"
-        }
-      ]
-    },
-    {
-      "time": "Tue Dec 29 2026 15:24:08 GMT+0000 (Coordinated Universal Time)",
-      "epoch": 1798557848.196,
-      "trends": [
-        {
-          "name": "Cuba",
-          "url": "https://twitter.com/search?q=Cuba",
-          "tweet_count": "6.3M"
-        },
-        {
-          "name": "Trump",
-          "url": "https://twitter.com/search?q=Trump",
-          "tweet_count": "3.3M"
-        },
-        {
-          "name": "Havana",
-          "url": "https://twitter.com/search?q=Havana",
-          "tweet_count": "344K"
-        },
-        {
-          "name": "The US",
-          "url": "https://twitter.com/search?q=The%20US",
-          "tweet_count": "473K"
-        },
-        {
-          "name": "Castro",
-          "url": "https://twitter.com/search?q=Castro",
-          "tweet_count": "337K"
-        },
-        {
-          "name": "Venezuela",
-          "url": "https://twitter.com/search?q=Venezuela",
-          "tweet_count": "392K"
-        },
-        {
-          "name": "China",
-          "url": "https://twitter.com/search?q=China",
-          "tweet_count": "414K"
-        },
-        {
-          "name": "Communist",
-          "url": "https://twitter.com/search?q=Communist",
-          "tweet_count": "376K"
-        },
-        {
-          "name": "Bob Rae",
-          "url": "https://twitter.com/search?q=Bob%20Rae",
-          "tweet_count": ""
-        },
-        {
-          "name": "Taiwan",
-          "url": "https://twitter.com/search?q=Taiwan",
-          "tweet_count": "84K"
-        },
-        {
-          "name": "Gallant",
-          "url": "https://twitter.com/search?q=Gallant",
-          "tweet_count": ""
-        },
-        {
-          "name": "Epstein",
-          "url": "https://twitter.com/search?q=Epstein",
-          "tweet_count": "590K"
-        },
-        {
-          "name": "Maddox Schultz",
-          "url": "https://twitter.com/search?q=Maddox%20Schultz",
-          "tweet_count": ""
-        },
-        {
-          "name": "Ivan Demidov",
-          "url": "https://twitter.com/search?q=Ivan%20Demidov",
-          "tweet_count": ""
-        },
-        {
-          "name": "Florida",
-          "url": "https://twitter.com/search?q=Florida",
-          "tweet_count": "208K"
-        },
-        {
-          "name": "#PunterClashDonPay",
-          "url": "https://twitter.com/search?q=%23PunterClashDonPay",
-          "tweet_count": ""
-        },
-        {
-          "name": "Kent Hughes",
-          "url": "https://twitter.com/search?q=Kent%20Hughes",
-          "tweet_count": ""
-        },
-        {
-          "name": "Rubio",
-          "url": "https://twitter.com/search?q=Rubio",
-          "tweet_count": "398K"
-        },
-        {
-          "name": "Alaska",
-          "url": "https://twitter.com/search?q=Alaska",
-          "tweet_count": "30K"
-        },
-        {
-          "name": "Latvia",
-          "url": "https://twitter.com/search?q=Latvia",
-          "tweet_count": ""
-        },
-        {
-          "name": "Batista",
-          "url": "https://twitter.com/search?q=Batista",
-          "tweet_count": "37K"
-        },
-        {
-          "name": "Commies",
-          "url": "https://twitter.com/search?q=Commies",
-          "tweet_count": "38K"
-        },
-        {
-          "name": "#HappyBirthdayTaehyung",
-          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
-          "tweet_count": "30K"
-        },
-        {
-          "name": "Gibbs",
-          "url": "https://twitter.com/search?q=Gibbs",
-          "tweet_count": "42K"
-        },
-        {
-          "name": "Beckett Hamilton",
-          "url": "https://twitter.com/search?q=Beckett%20Hamilton",
-          "tweet_count": ""
-        },
-        {
-          "name": "Heiskanen",
-          "url": "https://twitter.com/search?q=Heiskanen",
-          "tweet_count": ""
-        },
-        {
-          "name": "Giants",
-          "url": "https://twitter.com/search?q=Giants",
-          "tweet_count": "72K"
-        },
-        {
-          "name": "Cobalt",
-          "url": "https://twitter.com/search?q=Cobalt",
-          "tweet_count": "44K"
-        },
-        {
-          "name": "lana",
-          "url": "https://twitter.com/search?q=lana",
-          "tweet_count": "154K"
-        },
-        {
-          "name": "International",
-          "url": "https://twitter.com/search?q=International",
-          "tweet_count": "299K"
-        },
-        {
-          "name": "Taco Tuesday",
-          "url": "https://twitter.com/search?q=Taco%20Tuesday",
-          "tweet_count": ""
-        },
-        {
-          "name": "La Havane",
-          "url": "https://twitter.com/search?q=La%20Havane",
-          "tweet_count": "31K"
-        },
-        {
-          "name": "Nabers",
-          "url": "https://twitter.com/search?q=Nabers",
-          "tweet_count": "20K"
-        },
-        {
-          "name": "Ethel",
-          "url": "https://twitter.com/search?q=Ethel",
-          "tweet_count": "93K"
-        },
-        {
-          "name": "Monroe Doctrine",
-          "url": "https://twitter.com/search?q=Monroe%20Doctrine",
-          "tweet_count": "12K"
-        },
-        {
-          "name": "#WWERaw",
-          "url": "https://twitter.com/search?q=%23WWERaw",
-          "tweet_count": "27K"
-        },
-        {
-          "name": "MAID",
-          "url": "https://twitter.com/search?q=MAID",
-          "tweet_count": "29K"
-        },
-        {
-          "name": "North Korea",
-          "url": "https://twitter.com/search?q=North%20Korea",
-          "tweet_count": "19K"
-        },
-        {
-          "name": "As a Canadian",
-          "url": "https://twitter.com/search?q=As%20a%20Canadian",
-          "tweet_count": ""
-        },
-        {
-          "name": "États-Unis",
-          "url": "https://twitter.com/search?q=%C3%89tats-Unis",
-          "tweet_count": "68K"
-        },
-        {
-          "name": "Dr Pepper",
-          "url": "https://twitter.com/search?q=Dr%20Pepper",
-          "tweet_count": ""
-        },
-        {
-          "name": "Congress",
-          "url": "https://twitter.com/search?q=Congress",
-          "tweet_count": "321K"
-        },
-        {
-          "name": "#WorldJuniors",
-          "url": "https://twitter.com/search?q=%23WorldJuniors",
-          "tweet_count": ""
-        },
-        {
-          "name": "JJ McCarthy",
-          "url": "https://twitter.com/search?q=JJ%20McCarthy",
-          "tweet_count": ""
-        },
-        {
-          "name": "Olamide",
-          "url": "https://twitter.com/search?q=Olamide",
-          "tweet_count": "120K"
-        },
-        {
-          "name": "Slovakia",
-          "url": "https://twitter.com/search?q=Slovakia",
-          "tweet_count": ""
-        },
-        {
-          "name": "Macron",
-          "url": "https://twitter.com/search?q=Macron",
-          "tweet_count": "120K"
-        },
-        {
-          "name": "Good Tuesday",
-          "url": "https://twitter.com/search?q=Good%20Tuesday",
-          "tweet_count": ""
-        },
-        {
-          "name": "Free Palestine",
-          "url": "https://twitter.com/search?q=Free%20Palestine",
-          "tweet_count": "60K"
-        },
-        {
-          "name": "Western Hemisphere",
-          "url": "https://twitter.com/search?q=Western%20Hemisphere",
-          "tweet_count": "17K"
-        }
-      ]
     }
   ],
   "google": [
     {
-      "keyword": "u.s. cuba",
-      "traffic": "1000+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkMbSiQ9GA3s30-RunnPuCxwTIrcw-3QVxT0QGRarONQZas4aOfyfDxnsZXHM",
-      "picture_source": "BBC",
-      "pub_date": "Wed, 30 Dec 2026 04:10:00 -0800",
+      "keyword": "pl",
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTITXnytYDR8x-J558AN6_d88zFzNouDkVa-V0qkHTYwKJrOE51zqqGsMHJfBw",
+      "picture_source": "wPolityce.pl",
+      "pub_date": "Wed, 30 Dec 2026 11:50:00 -0800",
       "news": [
         {
-          "title": "Cuba backlash at UN meeting puts distance between US and European allies",
-          "url": "https://www.bbc.com/news/videos/cvgll0pk1pzzo",
+          "title": "Już nie tylko dramatyczny stan finansów publicznych, ale i wyraźne spowolnienie wzrostu PKB",
+          "url": "https://wpolityce.pl/publicystyka/juz-nie-tylko-dramatyczny-stan-finansow-publicznych,451357",
+          "source": "wPolityce.pl",
+          "snippet": "",
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTITXnytYDR8x-J558AN6_d88zFzNouDkVa-V0qkHTYwKJrOE51zqqGsMHJfBw"
+        },
+        {
+          "title": "Prof. Chojna-Duch w Newsmax Polska o finansach państwa: Schodzimy w dół",
+          "url": "https://newsmaxpolska.pl/gospodarka/aktualnosci/90690/prof-chojna-duch-w-newsmax-polska-o-finansach-panstwa-schodzimy-w-dol/news",
+          "source": "Newsmax Polska",
+          "snippet": "",
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrXLhgbEo79vILV9RxekYGNxuYWCV1eaTsnx4oQTOVWtrc5Q6xF7fMGceVctI"
+        },
+        {
+          "title": "Pod kontrolą, mówi resort. W dziesięć miesięcy dług urósł o 364,5 mld zł",
+          "url": "https://dzienniknarodowy.pl/pod-kontrola-mowi-resort-w-dziesiec-miesiecy-dlug-urosl-o-3645-mld-zl/",
+          "source": "https://dzienniknarodowy.pl/",
+          "snippet": "",
+          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9ocXDzCabd19JDTuwNvN_3hOpQ0v-6qqdmRHaepKQg6Ei_eQPFdkgfai1E9k"
+        }
+      ]
+    },
+    {
+      "keyword": "premier league",
+      "traffic": "2000+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuKp89u3_3v5PXRia1hJQpT5kFqYXIsbv5skqKxQCS8K_C2KI1yKLmYXMnT54",
+      "picture_source": "BBC",
+      "pub_date": "Wed, 30 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "Premier League: Rashford gives Man Utd early lead, Arsenal visit Fulham, Brentford lead",
+          "url": "https://www.bbc.com/sport/football/live/c34gn2wljzwdt",
           "source": "BBC",
           "snippet": "",
-          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkMbSiQ9GA3s30-RunnPuCxwTIrcw-3QVxT0QGRarONQZas4aOfyfDxnsZXHM"
+          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuKp89u3_3v5PXRia1hJQpT5kFqYXIsbv5skqKxQCS8K_C2KI1yKLmYXMnT54"
         },
         {
-          "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy",
+          "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
           "source": "The Guardian",
           "snippet": "",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuNP4IvqTRp2_qCgkHAqlWcc8WzeDlCdF6NbLL7L8YqVCNdTwmwNw1djD10A0"
+          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRY_u04CF8icOcctWGP7nn3wmokEE3AfXW_VfVGW8RNBS_q5oKlLgJFCErse4I"
         },
         {
-          "title": "US strikes Cuba live: US considers ‘hemisphere its own’, says Havana",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
-          "source": "Al Jazeera",
+          "title": "This midweek's Premier League fixtures and channels",
+          "url": "https://www.skysports.com/football/news/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+          "source": "Sky Sports",
           "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSki5sDQlDZRmDU5W0CXH0H12K8cOV2LEEbPxpN5hzmf_IfurF4W4V1Kc4-Hi4"
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUd6RHQZ40S66rlnbpqLMQfZGg6DzPk6H8uaH3SM39ii-KVWUoIh6zq1J5P58"
         }
       ]
     },
     {
-      "keyword": "trailer park boys death",
+      "keyword": "911",
       "traffic": "100+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNMWbXbqUjm3TCglXPGlhG8lO59eEflkdvxtizYi83WhcgxUva8gBlpMciSXU",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvowa0TBIbLVkesQYjoiyXPv5Mmzk9Wk2NhIImQyVbE1_hRv6hw4AjLxfwiio",
       "picture_source": "CBC",
-      "pub_date": "Wed, 30 Dec 2026 03:40:00 -0800",
+      "pub_date": "Wed, 30 Dec 2026 11:40:00 -0800",
       "news": [
         {
-          "title": "Actor Daniel Lillford, who played Pte. Leslie Dancer on Trailer Park Boys, dies",
-          "url": "https://www.cbc.ca/lite/story/9.7476965",
+          "title": "Wrong McDonald's order, time zone trouble among B.C.'s top 10 nuisance 911 calls",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/ecomm-911-nuisance-calls-mcdonalds-time-zone-9.7476652",
           "source": "CBC",
           "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNMWbXbqUjm3TCglXPGlhG8lO59eEflkdvxtizYi83WhcgxUva8gBlpMciSXU"
+          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvowa0TBIbLVkesQYjoiyXPv5Mmzk9Wk2NhIImQyVbE1_hRv6hw4AjLxfwiio"
         },
         {
-          "title": "Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/",
-          "source": "The Hollywood Reporter",
+          "title": "Most unusual 911 calls of 2026",
+          "url": "https://www.ctvnews.ca/vancouver/video/2026/12/30/most-unusual-911-calls-of-2026/",
+          "source": "CTV News",
           "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWbjnWCYzU77b1egw0DpBTQhYHOcwLFBhau9IFnzgxfEPkI1QxV5NDlOmmkzk"
+          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXuJeKPg9CVgENaLp-u5cFU6zugMcDWKsb3_fUq9dVTBbgDWVNiDF-0OMuB88"
         },
         {
-          "title": "'Trailer Park Boys' actor Daniel Lillford dies on Christmas Day",
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/28/daniel-lillford-dead-trailer-park-boys/93402741007/",
-          "source": "USA Today",
+          "title": "Unhappy DoorDash order, airline refuses upgrade among B.C.'s most bizarre 911 calls",
+          "url": "https://ca.finance.yahoo.com/news/unhappy-doordash-order-airline-refuses-180659772.html",
+          "source": "Yahoo! Finance Canada",
           "snippet": "",
-          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWN1dILUn1jdBhPljgvO5QbSmCdLbnCeXJRQeh0w3t6GB2xIKF6GTX2gAlCjY"
+          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4zz7VEnYDEbbdFpkPrEhBbDkG84UMgCDX-LVvLgfeYkqrfJlWSRmrBlFsnNw"
         }
       ]
     },
     {
-      "keyword": "loto max",
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmbehajOB3GiCDy66KUOdR5BkSR_PCDs4cutVGmovGgKFBnnyXebZp4YPzdWA",
-      "picture_source": "TVA Nouvelles",
-      "pub_date": "Wed, 30 Dec 2026 03:10:00 -0800",
-      "news": [
-        {
-          "title": "Lotto Max: un gros lot historique de 90 M$ en jeu pour le dernier tirage de l'année",
-          "url": "https://www.tvanouvelles.ca/2026/12/29/lotto-max-un-gros-lot-historique-de-90-m-en-jeu-pour-le-dernier-tirage-de-lannee",
-          "source": "TVA Nouvelles",
-          "snippet": "",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmbehajOB3GiCDy66KUOdR5BkSR_PCDs4cutVGmovGgKFBnnyXebZp4YPzdWA"
-        },
-        {
-          "title": "Voici les Québécois qui ont remporté plus de 1 M$ à Loto-Québec en 2026",
-          "url": "https://www.narcity.com/fr/nouveaux-millionnaires-loto-quebec-2026",
-          "source": "Narcity",
-          "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_77em5PP8qE7zCSUnJGITapQ_FtnUsdXKHDUGOJKlegp1dTdUYoWCrTKeGbQ"
-        },
-        {
-          "title": "Bilan 2026 : Gino Gagné remporte 5 M$ au Lotto 6/49",
-          "url": "https://journallesoir.ca/2026/12/25/bilan-2026-gino-gagne-remporte-5-m-au-lotto-6-49/",
-          "source": "Journal Le Soir",
-          "snippet": "",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0XaTFFIkyqh0ESNLneNZHrsiMcmoXIPLnN21QjuLihQcWGf1PnTzpVjisQXE"
-        }
-      ]
-    },
-    {
-      "keyword": "horoscope",
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPrJw7BaiQLlUq-oBefljeys-ojTL1rs7DsoQ_sqjN-SeQOXNRugT4rbzzHRk",
-      "picture_source": "Rythme 102.9",
-      "pub_date": "Wed, 30 Dec 2026 02:50:00 -0800",
-      "news": [
-        {
-          "title": "Balances et Capricornes : 2027 vous réserve tout un choc",
-          "url": "https://montreal.rythmefm.com/audio/823149/balances-et-capricornes-2027-vous-reserve-tout-un-choc",
-          "source": "Rythme 102.9",
-          "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPrJw7BaiQLlUq-oBefljeys-ojTL1rs7DsoQ_sqjN-SeQOXNRugT4rbzzHRk"
-        },
-        {
-          "title": "Uranus rétrograde : ces 5 signes astrologiques pourraient voir leur vie changer début 2027",
-          "url": "https://www.ohmymag.com/astro/astrologie/art191941-uranus-retrograde-ces-5-signes-astrologiques-pourraient-voir-leur-vie-changer-debut-2027.html",
-          "source": "Ohmymag",
-          "snippet": "",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ66q9bVz0NHaJT2SU1KyLb48-Mkc9JT_W1cDPFXYWhZNxTwTreKTC0k3NraI"
-        },
-        {
-          "title": "Cancer, septembre pourrait faire avancer un projet important en 2027",
-          "url": "https://www.marieclaire.fr/astro/horoscope/previsions-astro-cancer-2027-01a28417-c1f8-7477-8117-cda661fdf670",
-          "source": "Marie Claire",
-          "snippet": "",
-          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQM3dNp5uTg95Je1H5Aili6L71VKyT7kHdnM4hNaRVaK_J_5-JlJHNDZo-LW4g"
-        }
-      ]
-    },
-    {
-      "keyword": "jennifer lawrence",
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh-EZMtEfMntOD1gWmVk6b2rs1-yCJcOCX-RVJ6CbaZpCfLX0cxkHLXBb_08w",
-      "picture_source": "People.com",
-      "pub_date": "Tue, 29 Dec 2026 23:30:00 -0800",
-      "news": [
-        {
-          "title": "Emma Stone Responds to Close Friend Jennifer Lawrence’s Claims That She Would Beat Her in a Physical Fight",
-          "url": "https://people.com/emma-stone-responds-to-jennifer-lawrence-claim-beat-her-in-fight-12408276",
-          "source": "People.com",
-          "snippet": "",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh-EZMtEfMntOD1gWmVk6b2rs1-yCJcOCX-RVJ6CbaZpCfLX0cxkHLXBb_08w"
-        },
-        {
-          "title": "Emma Stone Just Admitted Jennifer Lawrence Would Beat Her in a Fight — But Her Savage Comeback Has Fans Picking Sides",
-          "url": "https://www.mcgoo.com.au/emma-stone-just-admitted-jennifer-lawrence-would-beat-her-in-a-fight-but-her-savage-comeback-has-fans-picking-sides/",
-          "source": "www.mcgoo.com.au",
-          "snippet": "",
-          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVBDgmSSFYB_M6GJcCDGJsj7cdf0GXr31lvr10fIIPw6rSjDMYSiX0mF5lSg8"
-        },
-        {
-          "title": "Emma Stone Admits Jennifer Lawrence Could Beat Her in a Fight, But There’s a Catch",
-          "url": "https://parade.com/news/emma-stone-jennifer-lawrence-fight-response",
-          "source": "Parade Magazine",
-          "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR58K0btcZ99lZ09AfBXKRUEolzl8ZFrG4T4tFh1j8YM4PEEfnTy4p1E7aJOKE"
-        }
-      ]
-    },
-    {
-      "keyword": "carson cooper",
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9Tum5QLpPLvvJhhx-kIliGfug4yBHO9aChZ8z1T9kgA1xbnsvXigCc2DpK9k",
-      "picture_source": "Lake Show Life",
-      "pub_date": "Tue, 29 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "Lakers ledger: Carson Cooper keeps shining, Jake LaRavia is oozing confidence, and more",
-          "url": "https://lakeshowlife.com/lakers-ledger-carson-cooper-keeps-shining-jake-laravia-oozing-confidence-and-more",
-          "source": "Lake Show Life",
-          "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9Tum5QLpPLvvJhhx-kIliGfug4yBHO9aChZ8z1T9kgA1xbnsvXigCc2DpK9k"
-        },
-        {
-          "title": "JJ Redick reveals what he told Walker Kessler at halftime to inspire Lakers win over Rockets",
-          "url": "https://uk.sports.yahoo.com/news/jj-redick-reveals-told-walker-114500133.html",
-          "source": "Yahoo",
-          "snippet": "",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4Mpn1nCkP_GIJtDnbJ93eQJ8g75FiYjre8V-FOt_ZX9s5WVDIkzosLu-mb4c"
-        },
-        {
-          "title": "Austin Reaves on Lakers’ team-first culture",
-          "url": "https://www.talkbasket.net/237226-austin-reaves-on-lakers-team-first-culture",
-          "source": "TalkBasket.net",
-          "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnRAXZEey02IK8wQwPUSNL5Tq06DUXjsEiEdCns7GgemD0uDIWuHMzFdhyv_8"
-        }
-      ]
-    },
-    {
-      "keyword": "philly",
+      "keyword": "aston villa vs liverpool",
       "traffic": "1000+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqqfWHxp_ffFS9k-aigCI5k-t44ZekQkKrtpawNG4e0mac_IEv2uRalTPaSAI",
-      "picture_source": "6abc Philadelphia",
-      "pub_date": "Tue, 29 Dec 2026 22:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXsENTB1nAH9we9awnqEsKbStaLNn8gZmRd2rVTep6L0Ag1we2EuAmQToDiBc",
+      "picture_source": "BBC",
+      "pub_date": "Wed, 30 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Longtime Philadelphia attorney Jimmy Binns dies at 86",
-          "url": "https://6abc.com/post/longtime-philadelphia-attorney-jimmy-binns-dies-86/20207584/",
-          "source": "6abc Philadelphia",
+          "title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
+          "source": "BBC",
           "snippet": "",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqqfWHxp_ffFS9k-aigCI5k-t44ZekQkKrtpawNG4e0mac_IEv2uRalTPaSAI"
+          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXsENTB1nAH9we9awnqEsKbStaLNn8gZmRd2rVTep6L0Ag1we2EuAmQToDiBc"
         },
         {
-          "title": "Jimmy Binns, Philadelphia lawyer and civic leader, dies; IBEW Local 98 shares tribute",
-          "url": "https://www.fox29.com/news/jimmy-binns-philadelphia-lawyer-civic-leader-dies-ibew-local-98-shares-tribute",
-          "source": "FOX 29 Philadelphia",
+          "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
+          "source": "Liverpool FC",
           "snippet": "",
-          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1JaPZeYIyEj1J3DA91Qq0VsrycXNDjOY_3CHf2Ft4FB7IJ-zHE9DNvEmCKes"
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtnOHKudBXODHWoFtbox7tHVv8KK93SOzZRYlO2Y1NJ-qpRKFBM5Xxswmy-IU"
         },
         {
-          "title": "Jimmy Binns, longtime Philadelphia lawyer and philanthropist, dies at 86",
-          "url": "https://www.cbsnews.com/philadelphia/news/jimmy-binns-dies/",
-          "source": "CBS News",
-          "snippet": "",
-          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3B0OhD2RlFWPHA-YnaGQsmRla4mltAWtttFtZZP7jt6MbjcPGiX_pxbR-_v0"
-        }
-      ]
-    },
-    {
-      "keyword": "jennifer aniston",
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkfLFrT6boe_XJ62S0qFq3MULO4El7a69-G6FX6SsKLtBULIV-3z0MikbOZ94",
-      "picture_source": "Entertainment Weekly",
-      "pub_date": "Tue, 29 Dec 2026 22:00:00 -0800",
-      "news": [
-        {
-          "title": "Reese Witherspoon brought her newborn daughter to ‘Friends’ set: ‘We hear you have a baby’",
-          "url": "https://ew.com/reese-witherspoon-brought-newborn-daughter-ava-to-friends-set-12368072",
-          "source": "Entertainment Weekly",
-          "snippet": "",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkfLFrT6boe_XJ62S0qFq3MULO4El7a69-G6FX6SsKLtBULIV-3z0MikbOZ94"
-        },
-        {
-          "title": "Jennifer Aniston, 57, Wore the Flattering Skinny-Jean Alternative Hailey Bieber, 30, Is Also on Board With",
-          "url": "https://www.instyle.com/jennifer-aniston-hailey-bieber-cigarette-jeans-12387343",
-          "source": "InStyle",
-          "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-B0PaFixb2qxAHa4MzG_MvilDWbehvxbJifXC21O-jYC5GxKgTbvlV7YjYiY"
-        },
-        {
-          "title": "Jennifer Aniston’s Hair In Her New Holiday Movie Is So Good I’m Having Flashbacks To The Rachel",
-          "url": "https://www.cinemablend.com/movies/jennifer-aniston-hair-holiday-movie-so-good-flashbacks-the-rachel-friends-naughty",
-          "source": "Cinemablend",
-          "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBaGDXufT18gbmfsA0gpSjXh9zqS1CZNRDfgOz-FSdf0KE1S2952M9zIllDZw"
-        }
-      ]
-    },
-    {
-      "keyword": "darius acuff jr.",
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPbp-J8kTRcCZyPUg4kkCgTap2Mc7T7ARpjWdFggyjlOEZTi7xag1rWxPrXBs",
-      "picture_source": "Yahoo",
-      "pub_date": "Tue, 29 Dec 2026 21:40:00 -0800",
-      "news": [
-        {
-          "title": "Kings Rookie Acuff Jr. Praises Interim Coach Woodson",
-          "url": "https://ca.sports.yahoo.com/news/kings-rookie-acuff-jr-praises-014204763.html",
+          "title": "'A favourite to win the trophy!' - Unai Emery delivers bold Liverpool verdict ahead of huge Villa Park clash",
+          "url": "https://ca.sports.yahoo.com/news/favourite-win-trophy-unai-emery-103929434.html",
           "source": "Yahoo",
           "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPbp-J8kTRcCZyPUg4kkCgTap2Mc7T7ARpjWdFggyjlOEZTi7xag1rWxPrXBs"
-        },
-        {
-          "title": "Matt and Kayla | Hour 2 | 12.28.26",
-          "url": "https://sactownsports.com/watch/matt-and-kayla-hour-2-122826/01a2be52-82d3-800a-dca9-cc45b803700a",
-          "source": "Sactown Sports 1140 AM",
-          "snippet": "",
-          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_swSd6R2ZWL5LSlMvfo0kwLya2yqABXZ0A6XCO_nglbK8553j7fvwA_2i1xs"
-        },
-        {
-          "title": "Mike Woodson compares Darius Acuff Jr.'s rookie Kings season to Isiah Thomas",
-          "url": "https://www.nbcsportsbayarea.com/video/nba/sacramento-kings/doug-christie-interview-watch-video-47/1991828/",
-          "source": "NBC Sports Bay Area & California",
-          "snippet": "",
-          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsaGLelzUwlQo4qi3_QV7nTeMi3dpW3fHvQToqu84fWHIb7E4FbU-EjO0ElpU"
+          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0Uj41fbAR0eNgsHYDmPvIUclOBKU614mR016kP1z6vaNfbh_p0HaHGZ192a0"
         }
       ]
     },
     {
-      "keyword": "jonathan massaquoi",
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR83apUdHwjBeq2dY2lRN8XozxVMr89uLfJynAEdVy7VJtYHWSsl8z48i0-OE",
-      "picture_source": "Fox News",
-      "pub_date": "Tue, 29 Dec 2026 21:30:00 -0800",
+      "keyword": "ipswich town vs chelsea",
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRN--8Qxk6SpVhYXwKc4J4qEPcP50q02xE_7RsnzoH922nT9Jms7MqfUebM38",
+      "picture_source": "BBC",
+      "pub_date": "Wed, 30 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce",
-          "url": "https://www.foxnews.com/outkick-sports/former-nfl-defensive-end-jonathan-massaquoi-dead-38-atlanta-falcons-solemnly-announce",
-          "source": "Fox News",
+          "title": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cwq662m0lmplt",
+          "source": "BBC",
           "snippet": "",
-          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR83apUdHwjBeq2dY2lRN8XozxVMr89uLfJynAEdVy7VJtYHWSsl8z48i0-OE"
+          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRN--8Qxk6SpVhYXwKc4J4qEPcP50q02xE_7RsnzoH922nT9Jms7MqfUebM38"
         },
         {
-          "title": "Former Falcons DE Jonathan Massaquoi dies at 38",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-falcons-de-jonathan-massaquoi-dies-at-38",
-          "source": "NBC Sports",
+          "title": "Ipswich vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13610581/ipswich-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "source": "Sky Sports",
           "snippet": "",
-          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpx9XVar63MXn7zJCdmS_EnIaFHdNmbJQPS-11xN_16v7kVT_LLBWmZtIcsqE"
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUNMSM4CsV31pkvF7p27-TNBPc1BhuLY4nbfBxNdBSiiYiyMnFLhD--a6w9iQ"
         },
         {
-          "title": "Troy Mourns the Passing of Jonathan Massaquoi",
-          "url": "https://troytrojans.com/news/2026/12/29/football-troy-mourns-the-passing-of-jonathan-massaquoi",
-          "source": "Troy University Athletics",
+          "title": "Ipswich Town v Chelsea: Key stats and talking points",
+          "url": "https://ca.sports.yahoo.com/news/ipswich-town-v-chelsea-key-120936030.html",
+          "source": "Yahoo",
           "snippet": "",
-          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0uQ9VHFT5YWlDed6SUtx7vxud4OaZZgfFvcaGJrGIHxVaePMDUxLjGpXACvQ"
+          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUrjTojpJ1b6dX9Z3GRB10TmM9tORUFu094V7eZs87QM5H8q8tXErav78gfqQ"
+        }
+      ]
+    },
+    {
+      "keyword": "anaïs favron",
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRL71DjGh8rt8u6bKQvgXg922r05EMm0vFdcjTTfi7tS0irnP1nd5n-3p7HhU",
+      "picture_source": "Le Journal de Montréal",
+      "pub_date": "Wed, 30 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Anaïs Favron explique pourquoi elle a dû quitter la radio",
+          "url": "https://www.journaldemontreal.com/2026/12/30/anais-favron-explique-pourquoi-elle-a-du-quitter-la-radio-1",
+          "source": "Le Journal de Montréal",
+          "snippet": "",
+          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRL71DjGh8rt8u6bKQvgXg922r05EMm0vFdcjTTfi7tS0irnP1nd5n-3p7HhU"
+        },
+        {
+          "title": "Anaïs Favron a cessé de faire de la radio en raison de problèmes de santé",
+          "url": "https://www.noovomoi.ca/en-vedette/actualites-potins/article/anais-favron-a-cesse-de-faire-de-la-radio-en-raison-de-problemes-de-sante/",
+          "source": "Noovo Moi",
+          "snippet": "",
+          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_GOuvWuLgRBrkcxSoHcG45o0RKzgNzLT6olSxtZKHVzEnSSrcCqFr5CTy7_4"
+        },
+        {
+          "title": "Anaïs Favron donne des nouvelles après une pause d'un an",
+          "url": "https://showbizz.net/stars/anais-favron-donne-des-nouvelles-apres-une-pause-dun-an",
+          "source": "Showbizz.net",
+          "snippet": "",
+          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3_lVxx5weZBnVkdZc0FcH2bQe0PfwfQMdeyZNFD6L_3V-ce8X-Grd4dFHzWQ"
+        }
+      ]
+    },
+    {
+      "keyword": "fubo",
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRATDuc_3IJ9d79N7mc_oP66nsItn6bVMQWLNXaiwPVB5cTXNFYPaR-sBpGwJo",
+      "picture_source": "ESPN",
+      "pub_date": "Wed, 30 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Oregon 38-16 Houston (Dec 29, 2026) Game Recap",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874426",
+          "source": "ESPN",
+          "snippet": "",
+          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRATDuc_3IJ9d79N7mc_oP66nsItn6bVMQWLNXaiwPVB5cTXNFYPaR-sBpGwJo"
+        },
+        {
+          "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Houston-Oregon",
+          "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-houston-oregon-001825657.html",
+          "source": "Yahoo Sports",
+          "snippet": "",
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAg3RFkScMAWcaN2mTfQbsPjcpF9bmmHPue2gQEOQCswYKwW_71KYIk_r0zPA"
+        },
+        {
+          "title": "Everything Dan Lanning said after Oregon’s win over Houston in the Alamo Bowl",
+          "url": "https://www.oregonlive.com/ducks/2026/12/everything-dan-lanning-said-after-oregons-win-over-houston-in-the-alamo-bowl.html",
+          "source": "OregonLive.com",
+          "snippet": "",
+          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_dec3qWwbex71tCIbjoG8IvMGhVzL5j54hS7SHUMQgce-HSvFzlLgSyMYYck"
+        }
+      ]
+    },
+    {
+      "keyword": "2028 honda crv",
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUKAUq7_g-V12rmzx1rS19EMFxffqw-kNYVZ_jTAoNVaow9nx5x58r36vMsQs",
+      "picture_source": "Autoblog",
+      "pub_date": "Wed, 30 Dec 2026 11:20:00 -0800",
+      "news": [
+        {
+          "title": "2028 Honda CR-V Spy Shots Hint at a Radical New Look",
+          "url": "https://www.autoblog.com/news/2028-honda-cr-v-spy-shots-hint-at-a-radical-new-look",
+          "source": "Autoblog",
+          "snippet": "",
+          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUKAUq7_g-V12rmzx1rS19EMFxffqw-kNYVZ_jTAoNVaow9nx5x58r36vMsQs"
+        },
+        {
+          "title": "Seventh-Gen 2028 Honda CR-V Hybrid Shines Brightly in CGI Way Ahead of the Official Introduction",
+          "url": "https://www.autoevolution.com/news/seventh-gen-2028-honda-cr-v-hybrid-shines-brightly-in-cgi-way-ahead-of-the-official-introduction-280574.html",
+          "source": "autoevolution",
+          "snippet": "",
+          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7VpHMHWy0ejgLimuzsLJ4GRb11DW8A0KwHRM4RLBvxYg98yKpfN79T18R5tM"
+        }
+      ]
+    },
+    {
+      "keyword": "coventry vs brentford",
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJFI5ouzKRYiYeLcmRCeMam4OmWss6pO2zwT-DsZYm7ATmosUyhgJpXu5rpkY",
+      "picture_source": "BBC",
+      "pub_date": "Wed, 30 Dec 2026 11:10:00 -0800",
+      "news": [
+        {
+          "title": "Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cw077gd59gryt",
+          "source": "BBC",
+          "snippet": "",
+          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJFI5ouzKRYiYeLcmRCeMam4OmWss6pO2zwT-DsZYm7ATmosUyhgJpXu5rpkY"
+        },
+        {
+          "title": "'Still in the balance' - Coventry's half-term report",
+          "url": "https://ca.sports.yahoo.com/news/still-balance-coventrys-half-term-140422453.html",
+          "source": "Yahoo",
+          "snippet": "",
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcDjPUkJe6isGsc6Ds5wgSquOmTosRW33LB26kpGF8gqqW-ujU8Ft87B31vIU"
+        },
+        {
+          "title": "Preview: Coventry City vs. Brentford - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+          "source": "Sports Mole",
+          "snippet": "",
+          "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN2Gc1jQP1iRFTqvpH8aWPOtw1Umr_pc40oiSObJ836gKEWLgbPSDiV-foizU"
+        }
+      ]
+    },
+    {
+      "keyword": "fed minutes",
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEqCcqOv0EFwxNuRVBe-pywpjZohydjph5Gjg-va3uWJhV46JhtXz3BUv4iBE",
+      "picture_source": "CNBC",
+      "pub_date": "Wed, 30 Dec 2026 11:10:00 -0800",
+      "news": [
+        {
+          "title": "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates",
+          "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+          "source": "CNBC",
+          "snippet": "",
+          "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEqCcqOv0EFwxNuRVBe-pywpjZohydjph5Gjg-va3uWJhV46JhtXz3BUv4iBE"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes, Santa Claus rally in focus",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+          "source": "Yahoo Finance",
+          "snippet": "",
+          "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTd9YrVwTOUORlvqkeISM576rDESwlcE10aEViitARfHwLnT_xzBj2pETMytE"
+        },
+        {
+          "title": "Fed minutes to detail debate over inflation, longer-term economic changes",
+          "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+          "source": "Reuters",
+          "snippet": "",
+          "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvi_LG-Z-HwiPAZUKSSsqRB4_0euxLFnfuD0ZRXGBiw4UlanJM3tCaQl9t9q0"
         }
       ]
     }
@@ -6467,331 +6460,331 @@
     {
       "rank": "3",
       "status": "NEW",
-      "title": "I GOT MY 700 ELO BACK",
-      "url": "https://youtu.be/vru1jO4CM70",
-      "video_id": "vru1jO4CM70"
-    },
-    {
-      "rank": "4",
-      "status": "NEW",
-      "title": "YoniSosi(ተበቲኹ'ዩ TEBETIKUYU) Dec 2026",
-      "url": "https://youtu.be/Zu3t5fT4RSM",
-      "video_id": "Zu3t5fT4RSM"
-    },
-    {
-      "rank": "5",
-      "status": "-3",
-      "title": "Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown",
-      "url": "https://youtu.be/o3p5dkuFtxI",
-      "video_id": "o3p5dkuFtxI"
-    },
-    {
-      "rank": "6",
-      "status": "NEW",
       "title": "I Got A Job At A Pawn Shop…",
       "url": "https://youtu.be/Dtv7eBPUbIY",
       "video_id": "Dtv7eBPUbIY"
     },
     {
-      "rank": "7",
-      "status": "NEW",
-      "title": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
-      "url": "https://youtu.be/RaxaMp9rBS0",
-      "video_id": "RaxaMp9rBS0"
-    },
-    {
-      "rank": "8",
-      "status": "NEW",
-      "title": "HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT.",
-      "url": "https://youtu.be/xNm7FoSr670",
-      "video_id": "xNm7FoSr670"
-    },
-    {
-      "rank": "9",
-      "status": "NEW",
-      "title": "🔴LIVE | NEW Tarkov Season | Questing For NEW Boss | John | I've Got Flu | Half Stream | #BUNGULATE",
-      "url": "https://youtu.be/58N3KkWBhjQ",
-      "video_id": "58N3KkWBhjQ"
-    },
-    {
-      "rank": "10",
-      "status": "-9",
-      "title": "3 Times (feat. Sun.E Rai)",
-      "url": "https://youtu.be/93STSN6dtF0",
-      "video_id": "93STSN6dtF0"
-    },
-    {
-      "rank": "11",
-      "status": "NEW",
-      "title": "Gigi Murin's World of Whimsy - Official Announcement Trailer",
-      "url": "https://youtu.be/7NoMQkvV0xs",
-      "video_id": "7NoMQkvV0xs"
-    },
-    {
-      "rank": "12",
-      "status": "NEW",
-      "title": "THINKING SPACE II 95%x2 (29-100x5, 46-100x16) 🔴 23 END ATTEMPTS",
-      "url": "https://youtu.be/MyAnwE4hgCg",
-      "video_id": "MyAnwE4hgCg"
-    },
-    {
-      "rank": "13",
-      "status": "NEW",
-      "title": "\"Mountain Glow Peaceful Twilight\" Beautiful Relaxing Music, Peaceful Instrumental Music by Tim Janis",
-      "url": "https://youtu.be/PSDpM7K06vY",
-      "video_id": "PSDpM7K06vY"
-    },
-    {
-      "rank": "14",
-      "status": "-3",
-      "title": "Baawri - Official Trailer | Taapsee Pannu | Prime Video India",
-      "url": "https://youtu.be/hJy8XoK2ZBY",
-      "video_id": "hJy8XoK2ZBY"
-    },
-    {
-      "rank": "15",
-      "status": "NEW",
-      "title": "THE LAST ELEVATOR – JAPANESE HORROR GAME 👻",
-      "url": "https://youtu.be/ImIO2cTlosY",
-      "video_id": "ImIO2cTlosY"
-    },
-    {
-      "rank": "16",
-      "status": "NEW",
-      "title": "Mia Guisse - Demandez-le (Clip Officiel)",
-      "url": "https://youtu.be/Jzm6PEAFi1E",
-      "video_id": "Jzm6PEAFi1E"
-    },
-    {
-      "rank": "17",
-      "status": "NEW",
-      "title": "Ocarina of Time sales SURGE after Zelda film trailer. Sh*t libs SEETHE: not casting trans Zelda WINS",
-      "url": "https://youtu.be/Iie8sQnp4tQ",
-      "video_id": "Iie8sQnp4tQ"
-    },
-    {
-      "rank": "18",
-      "status": "NEW",
-      "title": "I Opened a Prison in Gilla",
-      "url": "https://youtu.be/52FPwLuIAXo",
-      "video_id": "52FPwLuIAXo"
-    },
-    {
-      "rank": "19",
-      "status": "NEW",
-      "title": "Ranjha (Lyric Video) Noor Chahal | Ranjha Ranjha Kardi",
-      "url": "https://youtu.be/ycdUDBRu-bU",
-      "video_id": "ycdUDBRu-bU"
-    },
-    {
-      "rank": "20",
-      "status": "-15",
-      "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
-      "url": "https://youtu.be/GYgYqnsIUnU",
-      "video_id": "GYgYqnsIUnU"
-    },
-    {
-      "rank": "21",
-      "status": "NEW",
-      "title": "Game So Horrible I Had to Yap About It",
-      "url": "https://youtu.be/4Lkpgza2qpM",
-      "video_id": "4Lkpgza2qpM"
-    },
-    {
-      "rank": "22",
-      "status": "NEW",
-      "title": "Cozy Cabin Ambience & Balcony Jazz at Night - Hoa Mi Jazz (Official Music Video)",
-      "url": "https://youtu.be/m7wElHPiELY",
-      "video_id": "m7wElHPiELY"
-    },
-    {
-      "rank": "23",
-      "status": "NEW",
-      "title": "Brand New Leaked Ahsoka Season 2 Trailer",
-      "url": "https://youtu.be/IWl5PQ6r1jY",
-      "video_id": "IWl5PQ6r1jY"
-    },
-    {
-      "rank": "24",
-      "status": "NEW",
-      "title": "Reacting To IN THIS WORLD Stories..",
-      "url": "https://youtu.be/l6N6eoXAn9s",
-      "video_id": "l6N6eoXAn9s"
-    },
-    {
-      "rank": "25",
-      "status": "-21",
-      "title": "Cuba",
-      "url": "https://youtu.be/nN3lRDpzeYo",
-      "video_id": "nN3lRDpzeYo"
-    },
-    {
-      "rank": "26",
-      "status": "-18",
-      "title": "30 Things You Missed From The New Harry Potter Trailer",
-      "url": "https://youtu.be/nPMTwdE39j4",
-      "video_id": "nPMTwdE39j4"
-    },
-    {
-      "rank": "27",
-      "status": "NEW",
-      "title": "RIDICULOUS Blitz Chess World Championship",
-      "url": "https://youtu.be/n4jMZCtSCz4",
-      "video_id": "n4jMZCtSCz4"
-    },
-    {
-      "rank": "28",
-      "status": "NEW",
-      "title": "Jawani | Amrinder Gill | Latest Punjabi Song 2026 | New Punjabi Songs 2026 | Speed Records",
-      "url": "https://youtu.be/k71nVaCh31U",
-      "video_id": "k71nVaCh31U"
-    },
-    {
-      "rank": "29",
-      "status": "NEW",
-      "title": "BLUE EYE SAMURAI Season 2 Official Trailer 2 (2027)",
-      "url": "https://youtu.be/4FBQxdT3ObI",
-      "video_id": "4FBQxdT3ObI"
-    },
-    {
-      "rank": "30",
-      "status": "-20",
-      "title": "HOODBABY PEPPA | THUMB HURT (OFFICIAL VIDEO)",
-      "url": "https://youtu.be/_f_pMY9cPTE",
-      "video_id": "_f_pMY9cPTE"
-    },
-    {
-      "rank": "31",
-      "status": "NEW",
-      "title": "Pokémon Boundless Black 2: Unova United | Official Trailer (January 2027) DISCORD OUT NOW!",
-      "url": "https://youtu.be/6PXRJdJPy8c",
-      "video_id": "6PXRJdJPy8c"
-    },
-    {
-      "rank": "32",
-      "status": "-17",
-      "title": "Get Ready for a Frosty January in Hay Day!",
-      "url": "https://youtu.be/GXfw7Eq25EU",
-      "video_id": "GXfw7Eq25EU"
-    },
-    {
-      "rank": "33",
-      "status": "NEW",
-      "title": "Jhené Aiko - He Belongs (Official Video)",
-      "url": "https://youtu.be/I-JM2q42CDU",
-      "video_id": "I-JM2q42CDU"
-    },
-    {
-      "rank": "34",
-      "status": "NEW",
-      "title": "RUNAWAYS - OFFICIAL TRAILER",
-      "url": "https://youtu.be/KRpSn69kLtc",
-      "video_id": "KRpSn69kLtc"
-    },
-    {
-      "rank": "35",
-      "status": "NEW",
-      "title": "Testing SCARY Mario Myths You Should NEVER Try...",
-      "url": "https://youtu.be/YagxtgrUlIo",
-      "video_id": "YagxtgrUlIo"
-    },
-    {
-      "rank": "36",
-      "status": "NEW",
-      "title": "Yaar Nagine (Official Video) Bunny Johal | Nick Dhammu",
-      "url": "https://youtu.be/YiRjGoO9X70",
-      "video_id": "YiRjGoO9X70"
-    },
-    {
-      "rank": "37",
-      "status": "NEW",
-      "title": "I Turned an Alien Planet into an AI Data Center",
-      "url": "https://youtu.be/7y0v787mx1M",
-      "video_id": "7y0v787mx1M"
-    },
-    {
-      "rank": "38",
-      "status": "NEW",
-      "title": "RDB - 201 (disstrack)",
-      "url": "https://youtu.be/HRpqSQ6ZLlk",
-      "video_id": "HRpqSQ6ZLlk"
-    },
-    {
-      "rank": "39",
-      "status": "NEW",
-      "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
-      "url": "https://youtu.be/dXMw4_hcWpQ",
-      "video_id": "dXMw4_hcWpQ"
-    },
-    {
-      "rank": "40",
-      "status": "-33",
-      "title": "Love Options",
-      "url": "https://youtu.be/l6VyFlRh13A",
-      "video_id": "l6VyFlRh13A"
-    },
-    {
-      "rank": "41",
-      "status": "NEW",
-      "title": "Emma Becomes a MOM in GTA 5…",
-      "url": "https://youtu.be/J4y57v2vBAE",
-      "video_id": "J4y57v2vBAE"
-    },
-    {
-      "rank": "42",
+      "rank": "4",
       "status": "NEW",
       "title": "Bigul (Official Video) R Nait | Deepak Dhillon | Isha Sharma | Latest Punjabi Songs 2026",
       "url": "https://youtu.be/LDzibMdC-B4",
       "video_id": "LDzibMdC-B4"
     },
     {
+      "rank": "5",
+      "status": "NEW",
+      "title": "Star Wars Ahsoka Season 2 | Official Trailer 3 | Disney+",
+      "url": "https://youtu.be/VempHC-Tb3Q",
+      "video_id": "VempHC-Tb3Q"
+    },
+    {
+      "rank": "6",
+      "status": "NEW",
+      "title": "I GOT MY 700 ELO BACK",
+      "url": "https://youtu.be/vru1jO4CM70",
+      "video_id": "vru1jO4CM70"
+    },
+    {
+      "rank": "7",
+      "status": "NEW",
+      "title": "YoniSosi(ተበቲኹ'ዩ TEBETIKUYU) Dec 2026",
+      "url": "https://youtu.be/Zu3t5fT4RSM",
+      "video_id": "Zu3t5fT4RSM"
+    },
+    {
+      "rank": "8",
+      "status": "NEW",
+      "title": "Gigi Murin's World of Whimsy - Official Announcement Trailer",
+      "url": "https://youtu.be/7NoMQkvV0xs",
+      "video_id": "7NoMQkvV0xs"
+    },
+    {
+      "rank": "9",
+      "status": "NEW",
+      "title": "Exposing 7 HIDDEN SECRETS Inside Mobs Heads..",
+      "url": "https://youtu.be/7T-SGFkMT7g",
+      "video_id": "7T-SGFkMT7g"
+    },
+    {
+      "rank": "10",
+      "status": "NEW",
+      "title": "Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty",
+      "url": "https://youtu.be/Tc_PEJWuqr0",
+      "video_id": "Tc_PEJWuqr0"
+    },
+    {
+      "rank": "11",
+      "status": "NEW",
+      "title": "ROOT - Official Teaser | Gautham Ram Karthik | Aparshakti Khurana | Bhavya Trikha | Star Music",
+      "url": "https://youtu.be/65YlcZOTUYQ",
+      "video_id": "65YlcZOTUYQ"
+    },
+    {
+      "rank": "12",
+      "status": "NEW",
+      "title": "🔴LIVE | NEW Tarkov Season | Questing For NEW Boss | John | I've Got Flu | Half Stream | #BUNGULATE",
+      "url": "https://youtu.be/58N3KkWBhjQ",
+      "video_id": "58N3KkWBhjQ"
+    },
+    {
+      "rank": "13",
+      "status": "-3",
+      "title": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
+      "url": "https://youtu.be/RaxaMp9rBS0",
+      "video_id": "RaxaMp9rBS0"
+    },
+    {
+      "rank": "14",
+      "status": "-12",
+      "title": "Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown",
+      "url": "https://youtu.be/o3p5dkuFtxI",
+      "video_id": "o3p5dkuFtxI"
+    },
+    {
+      "rank": "15",
+      "status": "-14",
+      "title": "3 Times (feat. Sun.E Rai)",
+      "url": "https://youtu.be/93STSN6dtF0",
+      "video_id": "93STSN6dtF0"
+    },
+    {
+      "rank": "16",
+      "status": "NEW",
+      "title": "Scammers | Official Trailer | Netflix",
+      "url": "https://youtu.be/_278WdipeUo",
+      "video_id": "_278WdipeUo"
+    },
+    {
+      "rank": "17",
+      "status": "NEW",
+      "title": "THINKING SPACE II 95%x2 (29-100x5, 46-100x16) 🔴 23 END ATTEMPTS",
+      "url": "https://youtu.be/MyAnwE4hgCg",
+      "video_id": "MyAnwE4hgCg"
+    },
+    {
+      "rank": "18",
+      "status": "-5",
+      "title": "\"Mountain Glow Peaceful Twilight\" Beautiful Relaxing Music, Peaceful Instrumental Music by Tim Janis",
+      "url": "https://youtu.be/PSDpM7K06vY",
+      "video_id": "PSDpM7K06vY"
+    },
+    {
+      "rank": "19",
+      "status": "NEW",
+      "title": "HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT.",
+      "url": "https://youtu.be/xNm7FoSr670",
+      "video_id": "xNm7FoSr670"
+    },
+    {
+      "rank": "20",
+      "status": "NEW",
+      "title": "Game So Horrible I Had to Yap About It",
+      "url": "https://youtu.be/4Lkpgza2qpM",
+      "video_id": "4Lkpgza2qpM"
+    },
+    {
+      "rank": "21",
+      "status": "NEW",
+      "title": "Rema - Velvet",
+      "url": "https://youtu.be/GpRMQnKPZ5I",
+      "video_id": "GpRMQnKPZ5I"
+    },
+    {
+      "rank": "22",
+      "status": "+7",
+      "title": "BLUE EYE SAMURAI Season 2 Official Trailer 2 (2027)",
+      "url": "https://youtu.be/4FBQxdT3ObI",
+      "video_id": "4FBQxdT3ObI"
+    },
+    {
+      "rank": "23",
+      "status": "NEW",
+      "title": "I Opened a Prison in Gilla",
+      "url": "https://youtu.be/52FPwLuIAXo",
+      "video_id": "52FPwLuIAXo"
+    },
+    {
+      "rank": "24",
+      "status": "NEW",
+      "title": "Mia Guisse - Demandez-le (Clip Officiel)",
+      "url": "https://youtu.be/Jzm6PEAFi1E",
+      "video_id": "Jzm6PEAFi1E"
+    },
+    {
+      "rank": "25",
+      "status": "-11",
+      "title": "Baawri - Official Trailer | Taapsee Pannu | Prime Video India",
+      "url": "https://youtu.be/hJy8XoK2ZBY",
+      "video_id": "hJy8XoK2ZBY"
+    },
+    {
+      "rank": "26",
+      "status": "-14",
+      "title": "Reacting To IN THIS WORLD Stories..",
+      "url": "https://youtu.be/l6N6eoXAn9s",
+      "video_id": "l6N6eoXAn9s"
+    },
+    {
+      "rank": "27",
+      "status": "NEW",
+      "title": "Ranjha (Lyric Video) Noor Chahal | Ranjha Ranjha Kardi",
+      "url": "https://youtu.be/ycdUDBRu-bU",
+      "video_id": "ycdUDBRu-bU"
+    },
+    {
+      "rank": "28",
+      "status": "NEW",
+      "title": "Ocarina of Time sales SURGE after Zelda film trailer. Sh*t libs SEETHE: not casting trans Zelda WINS",
+      "url": "https://youtu.be/Iie8sQnp4tQ",
+      "video_id": "Iie8sQnp4tQ"
+    },
+    {
+      "rank": "29",
+      "status": "-23",
+      "title": "Testing SCARY Mario Myths You Should NEVER Try...",
+      "url": "https://youtu.be/YagxtgrUlIo",
+      "video_id": "YagxtgrUlIo"
+    },
+    {
+      "rank": "30",
+      "status": "-11",
+      "title": "Cozy Cabin Ambience & Balcony Jazz at Night - Hoa Mi Jazz (Official Music Video)",
+      "url": "https://youtu.be/m7wElHPiELY",
+      "video_id": "m7wElHPiELY"
+    },
+    {
+      "rank": "31",
+      "status": "-26",
+      "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
+      "url": "https://youtu.be/GYgYqnsIUnU",
+      "video_id": "GYgYqnsIUnU"
+    },
+    {
+      "rank": "32",
+      "status": "NEW",
+      "title": "THE LAST ELEVATOR – JAPANESE HORROR GAME 👻",
+      "url": "https://youtu.be/ImIO2cTlosY",
+      "video_id": "ImIO2cTlosY"
+    },
+    {
+      "rank": "33",
+      "status": "NEW",
+      "title": "Sundara Ravanan - Video Song | Athimanoharam | Mohanlal | Tharun Moorthy | Ashiq Usman |Jakes Bejoy",
+      "url": "https://youtu.be/T7KkQRWjfk0",
+      "video_id": "T7KkQRWjfk0"
+    },
+    {
+      "rank": "34",
+      "status": "NEW",
+      "title": "Brand New Leaked Ahsoka Season 2 Trailer",
+      "url": "https://youtu.be/IWl5PQ6r1jY",
+      "video_id": "IWl5PQ6r1jY"
+    },
+    {
+      "rank": "35",
+      "status": "NEW",
+      "title": "RIDICULOUS Blitz Chess World Championship",
+      "url": "https://youtu.be/n4jMZCtSCz4",
+      "video_id": "n4jMZCtSCz4"
+    },
+    {
+      "rank": "36",
+      "status": "-32",
+      "title": "Cuba",
+      "url": "https://youtu.be/nN3lRDpzeYo",
+      "video_id": "nN3lRDpzeYo"
+    },
+    {
+      "rank": "37",
+      "status": "-29",
+      "title": "30 Things You Missed From The New Harry Potter Trailer",
+      "url": "https://youtu.be/nPMTwdE39j4",
+      "video_id": "nPMTwdE39j4"
+    },
+    {
+      "rank": "38",
+      "status": "NEW",
+      "title": "The creator of Gears of War just called me out..",
+      "url": "https://youtu.be/3lPEgxAvWO4",
+      "video_id": "3lPEgxAvWO4"
+    },
+    {
+      "rank": "39",
+      "status": "NEW",
+      "title": "Jawani | Amrinder Gill | Latest Punjabi Song 2026 | New Punjabi Songs 2026 | Speed Records",
+      "url": "https://youtu.be/k71nVaCh31U",
+      "video_id": "k71nVaCh31U"
+    },
+    {
+      "rank": "40",
+      "status": "-29",
+      "title": "Pokémon Boundless Black 2: Unova United | Official Trailer (January 2027) DISCORD OUT NOW!",
+      "url": "https://youtu.be/6PXRJdJPy8c",
+      "video_id": "6PXRJdJPy8c"
+    },
+    {
+      "rank": "41",
+      "status": "NEW",
+      "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
+      "url": "https://youtu.be/dXMw4_hcWpQ",
+      "video_id": "dXMw4_hcWpQ"
+    },
+    {
+      "rank": "42",
+      "status": "NEW",
+      "title": "Another Reason | \"Another Sunrise, Another Reason to Be Thankful\" – Folk Indie",
+      "url": "https://youtu.be/lTgSPaG98xs",
+      "video_id": "lTgSPaG98xs"
+    },
+    {
       "rank": "43",
       "status": "NEW",
-      "title": "I Hate Minecraft Trappers",
-      "url": "https://youtu.be/OPu2gLlMxrc",
-      "video_id": "OPu2gLlMxrc"
+      "title": "Lore Teaser - \"Old Capital Reconstruction Plan\" | Zenless Zone Zero",
+      "url": "https://youtu.be/xshQmHAMGWI",
+      "video_id": "xshQmHAMGWI"
     },
     {
       "rank": "44",
-      "status": "NEW",
-      "title": "TWS (투어스) '연애의 조건(Love Options)' Dance Practice | 원곡 : 베스티(BESTie)",
-      "url": "https://youtu.be/Xxanjy0uPDI",
-      "video_id": "Xxanjy0uPDI"
+      "status": "-28",
+      "title": "HOODBABY PEPPA | THUMB HURT (OFFICIAL VIDEO)",
+      "url": "https://youtu.be/_f_pMY9cPTE",
+      "video_id": "_f_pMY9cPTE"
     },
     {
       "rank": "45",
       "status": "NEW",
-      "title": "🔴HITTING 1300 IN CHESS (TOP 6%)🔴",
-      "url": "https://youtu.be/u4EZsA_Wg-M",
-      "video_id": "u4EZsA_Wg-M"
+      "title": "Rockstar Updated GTA 6 Without Telling Us...",
+      "url": "https://youtu.be/mhLwMC4Jd-k",
+      "video_id": "mhLwMC4Jd-k"
     },
     {
       "rank": "46",
       "status": "NEW",
-      "title": "Letter To God | Shree Brar | New Punjabi Song",
-      "url": "https://youtu.be/wUoqF7OKprg",
-      "video_id": "wUoqF7OKprg"
+      "title": "Unchained Melody",
+      "url": "https://youtu.be/QsGgGS75SAo",
+      "video_id": "QsGgGS75SAo"
     },
     {
       "rank": "47",
       "status": "NEW",
-      "title": "I cheated..",
-      "url": "https://youtu.be/fXqaqTuPmTY",
-      "video_id": "fXqaqTuPmTY"
+      "title": "1000 Hunters vs Minecraft Trappers",
+      "url": "https://youtu.be/UOQwxifP5Cs",
+      "video_id": "UOQwxifP5Cs"
     },
     {
       "rank": "48",
-      "status": "-35",
-      "title": "Fake Friends - Mankirt Aulakh | Gurlej Akhtar | Saabi Bhinder | DJ Flow | New Punjabi Song 2026",
-      "url": "https://youtu.be/cn0prFzMXEQ",
-      "video_id": "cn0prFzMXEQ"
+      "status": "NEW",
+      "title": "Yaar Nagine (Official Video) Bunny Johal | Nick Dhammu",
+      "url": "https://youtu.be/YiRjGoO9X70",
+      "video_id": "YiRjGoO9X70"
     },
     {
       "rank": "49",
       "status": "NEW",
-      "title": "[8/10] 🔴 HELIOPOLIS 80%x5, 79%x7 || 27-100% x2",
-      "url": "https://youtu.be/npKPaLLaTN4",
-      "video_id": "npKPaLLaTN4"
+      "title": "SQUID GAME Red Light Green Light Challenge",
+      "url": "https://youtu.be/eLmW7f_Tzug",
+      "video_id": "eLmW7f_Tzug"
     }
   ]
 }
